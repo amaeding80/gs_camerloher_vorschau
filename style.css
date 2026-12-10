@@ -16,12 +16,11 @@
   font-display: swap;
 }
 
-/* Farben: Creme, Pfirsich, Himmelblau, helles Blattgrün; Ziegelrot nur für Wichtiges */
+/* Farben: Creme, Sand, Pfirsich; Ziegelrot nur für Wichtiges */
 :root {
   --creme: #FAF6EE;
   --sand: #F3EBDD;
   --pfirsich: #F6E7D8;
-  --himmel: #EAF3F8;
   --honig: #E8B04A;
   --honig-hell: #FBF0D6;
   --ziegel: #C2532F;
@@ -165,7 +164,6 @@ p { margin: 0 0 1rem; }
 .knopf_hell:hover { background: var(--weiss); color: var(--text); border-color: var(--text); }
 
 .abschnitt { padding: 2.2rem 0; }
-.abschnitt_himmel { background: var(--himmel); }
 .abschnitt_pfirsich { background: var(--pfirsich); }
 .abschnitt_sand { background: var(--sand); }
 .abschnitt_kopf { margin-bottom: 1.4rem; }
@@ -248,7 +246,7 @@ p { margin: 0 0 1rem; }
   border-radius: 8px;
   font-size: 1rem;
 }
-.anfahrt { background: var(--himmel); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.2rem; }
+.anfahrt { background: var(--sand); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.2rem; }
 
 /* Fuß */
 .fuss { background: var(--text); color: var(--creme); padding: 2.2rem 0 1.3rem; }
