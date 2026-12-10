@@ -1,16 +1,16 @@
 /* Grundschule Camerloherstraße Ismaning - Vorschau, warme Naturtöne */
 
 @font-face {
-  font-family: "Nunitosans";
-  src: url("schrift/NunitoSans.ttf") format("truetype");
-  font-weight: 200 1000;
+  font-family: "Sourcesans";
+  src: url("schrift/SourceSans3.ttf") format("truetype");
+  font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Fraunces";
-  src: url("schrift/Fraunces.ttf") format("truetype");
+  font-family: "Nunito";
+  src: url("schrift/Nunito.ttf") format("truetype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -19,11 +19,9 @@
 /* Farben: Creme, Pfirsich, Himmelblau, helles Blattgrün; Ziegelrot nur für Wichtiges */
 :root {
   --creme: #FAF6EE;
-  --sand: #F2EBDC;
+  --sand: #F3EBDD;
   --pfirsich: #F6E7D8;
   --himmel: #EAF3F8;
-  --salbei: #EEF5E6;
-  --blatt: #A9C98A;
   --honig: #E8B04A;
   --honig-hell: #FBF0D6;
   --ziegel: #C2532F;
@@ -41,9 +39,9 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  font-family: "Nunitosans", "Segoe UI", Arial, sans-serif;
+  font-family: "Sourcesans", "Segoe UI", Arial, sans-serif;
   font-size: 1.125rem;
-  line-height: 1.65;
+  line-height: 1.6;
   color: var(--text);
   background: var(--creme);
 }
@@ -59,7 +57,7 @@ a:focus-visible, summary:focus-visible, .knopf:focus-visible {
 }
 
 h1, h2, h3 {
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
   font-weight: 600;
   color: var(--text);
   line-height: 1.2;
@@ -115,8 +113,8 @@ p { margin: 0 0 1rem; }
   color: var(--text);
 }
 .logo_bild { width: 60px; height: auto; flex: none; }
-.logo_text { font-family: "Fraunces", Georgia, serif; font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
-.logo_text span { display: block; font-family: "Nunitosans", sans-serif; font-weight: 400; font-size: 1rem; color: var(--text-grau); }
+.logo_text { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
+.logo_text span { display: block; font-family: "Sourcesans", sans-serif; font-weight: 400; font-size: 1rem; color: var(--text-grau); }
 
 .menue { display: flex; flex-wrap: wrap; gap: 0.1rem 0.3rem; }
 .menue a {
@@ -129,7 +127,7 @@ p { margin: 0 0 1rem; }
   color: var(--text);
 }
 .menue a:hover { background: var(--sand); }
-.menue a[aria-current="page"] { background: var(--salbei); color: var(--text); }
+.menue a[aria-current="page"] { background: var(--sand); color: var(--text); }
 
 /* Kopfbereich mit Foto */
 .willkommen { padding: 0.6rem 0 1.5rem; }
@@ -169,7 +167,7 @@ p { margin: 0 0 1rem; }
 .abschnitt { padding: 2.2rem 0; }
 .abschnitt_himmel { background: var(--himmel); }
 .abschnitt_pfirsich { background: var(--pfirsich); }
-.abschnitt_salbei { background: var(--salbei); }
+.abschnitt_sand { background: var(--sand); }
 .abschnitt_kopf { margin-bottom: 1.4rem; }
 .abschnitt_kopf p { color: var(--text-grau); max-width: 38rem; }
 .abschnitt_kopf h2::after {
@@ -213,7 +211,7 @@ p { margin: 0 0 1rem; }
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--blatt);
+  background: var(--honig);
 }
 .terminliste li.ferientermin::before { background: var(--ziegel); }
 .termin_datum { font-weight: 800; color: var(--text); }
@@ -223,7 +221,7 @@ p { margin: 0 0 1rem; }
   display: grid;
   grid-template-columns: 1fr;
   gap: 1.2rem;
-  background: var(--salbei);
+  background: var(--creme);
   border-radius: 28px;
   padding: 1.25rem;
 }
@@ -250,7 +248,7 @@ p { margin: 0 0 1rem; }
   border-radius: 8px;
   font-size: 1rem;
 }
-.anfahrt { background: var(--salbei); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.2rem; }
+.anfahrt { background: var(--himmel); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.2rem; }
 
 /* Fuß */
 .fuss { background: var(--text); color: var(--creme); padding: 2.2rem 0 1.3rem; }
@@ -355,7 +353,7 @@ p { margin: 0 0 1rem; }
 
 .aushang_titel {
   display: block;
-  font-family: "Fraunces", Georgia, serif;
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
   font-size: 1.35rem;
   font-weight: 600;
   line-height: 1.25;
