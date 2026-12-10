@@ -25,7 +25,7 @@
     </a>
     <nav class="menue" aria-label="Hauptmenü">
       <a href="index.html" aria-current="page">Start</a>
-      <a href="index.html#schnellhilfe">Für Eltern</a>
+      <a href="elternlotse.html">Elternlotse</a>
       <a href="index.html#berichte">Schulleben</a>
       <a href="index.html#termine">Termine</a>
       <a href="kontakt.html">Kontakt</a>
@@ -44,8 +44,8 @@
           <h1>Willkommen an der Camerloher Grundschule</h1>
           <p>Schön, dass Sie da sind. Hier finden Sie schnell, was Sie für den Schulalltag brauchen.</p>
           <div class="knopfreihe">
-            <a class="knopf" href="https://edoop.de">Kind krankmelden</a>
-            <a class="knopf knopf_hell" href="tel:+498996079910">Sekretariat anrufen</a>
+            <a class="knopf knopf_wichtig" href="https://edoop.de">Kind krankmelden</a>
+            <a class="knopf knopf_umriss" href="tel:+498996079910">Sekretariat anrufen</a>
           </div>
         </div>
         <figure class="willkommen_bild">
@@ -61,114 +61,121 @@
     <div class="inhalt">
       <div class="abschnitt_kopf">
         <h2 id="titel_schnellhilfe">Schnell zur Antwort</h2>
-        <p>Die häufigsten Fragen an das Sekretariat. Einfach eine Kachel öffnen.</p>
+        <p>Die häufigsten Fragen an das Sekretariat. Einfach ein Thema öffnen.</p>
       </div>
-      <div class="kachelraster">
+      <div class="aushang">
 
-        <details class="kachel">
+        <details class="aushang_wichtig">
           <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></span>
-            <span><span class="kachel_titel">Kind krankmelden</span><span class="kachel_zusatz">bis 8 Uhr, in edoop</span></span>
+            <span class="wichtig_marke">Wichtig</span>
+            <span class="aushang_titel">Kind krankmelden</span>
+            <span class="aushang_zusatz">bis 8 Uhr, in edoop</span>
           </summary>
-          <div class="kachel_inhalt">
+          <div class="aushang_inhalt">
             <p>Bitte <strong>bis spätestens 8.00 Uhr</strong>. Am einfachsten in der edoop-App, auch gleich für mehrere Tage.</p>
-            <div class="kachel_unten">
-              <a class="knopf" href="https://edoop.de">In edoop melden</a>
-              <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/27-infos-a-bis-z/k/48-krankheit">Mehr zur Krankmeldung</a>
+            <div class="aushang_unten">
+              <a class="knopf knopf_wichtig" href="https://edoop.de">In edoop melden</a>
+              <a class="weiterlink" href="elternlotse.html#krankmelden">Alles zur Krankmeldung im Elternlotsen</a>
             </div>
           </div>
         </details>
 
-        <details class="kachel">
-          <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span><span class="kachel_titel">Unterrichtszeiten</span><span class="kachel_zusatz">Schulhaus öffnet 7.45 Uhr</span></span>
-          </summary>
-          <div class="kachel_inhalt">
-            <p>Das Schulhaus öffnet um <strong>7.45 Uhr</strong>. Die 1. Stunde beginnt um 8.00 Uhr.</p>
-            <table class="zeitentabelle">
-              <tbody>
-                <tr><th scope="row">7.45 – 8.00 Uhr</th><td>Vorviertelstunde</td></tr>
-                <tr><th scope="row">8.00 – 8.45 Uhr</th><td>1. Stunde</td></tr>
-                <tr><th scope="row">8.45 – 9.30 Uhr</th><td>2. Stunde</td></tr>
-                <tr><th scope="row">9.30 – 9.50 Uhr</th><td>große Pause</td></tr>
-                <tr><th scope="row">9.50 – 10.35 Uhr</th><td>3. Stunde</td></tr>
-                <tr><th scope="row">10.35 – 11.20 Uhr</th><td>4. Stunde</td></tr>
-                <tr><th scope="row">11.20 – 11.30 Uhr</th><td>kleine Pause</td></tr>
-                <tr><th scope="row">11.30 – 12.15 Uhr</th><td>5. Stunde</td></tr>
-                <tr><th scope="row">12.15 – 13.00 Uhr</th><td>6. Stunde</td></tr>
-                <tr><th scope="row">14.00 – 15.30 Uhr</th><td>Nachmittagsunterricht</td></tr>
-              </tbody>
-            </table>
-            <div class="kachel_unten">
-              <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/42-infos-a-bis-z/z/730-zeiten">Mehr zu den Zeiten</a>
-            </div>
-          </div>
-        </details>
+        <div class="aushang_spalten">
 
-        <details class="kachel">
-          <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span>
-            <span><span class="kachel_titel">Ferien und Termine</span><span class="kachel_zusatz">nächste Ferien</span></span>
-          </summary>
-          <div class="kachel_inhalt">
-            <p><strong data-termin="ferien">Alle Ferien stehen in der Terminliste.</strong></p>
-            <div class="kachel_unten">
-              <a class="knopf" href="#termine">Zu den Terminen</a>
-              <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/termine">Alle Termine 2026/2027</a>
+          <details class="aushang_eintrag">
+            <summary>
+              <span class="aushang_titel">Unterrichtszeiten</span>
+              <span class="aushang_zusatz">Schulhaus öffnet 7.45 Uhr</span>
+            </summary>
+            <div class="aushang_inhalt">
+              <p>Das Schulhaus öffnet um <strong>7.45 Uhr</strong>. Die 1. Stunde beginnt um 8.00 Uhr.</p>
+              <table class="zeitentabelle">
+                <tbody>
+                  <tr><th scope="row">7.45 – 8.00 Uhr</th><td>Vorviertelstunde</td></tr>
+                  <tr><th scope="row">8.00 – 8.45 Uhr</th><td>1. Stunde</td></tr>
+                  <tr><th scope="row">8.45 – 9.30 Uhr</th><td>2. Stunde</td></tr>
+                  <tr><th scope="row">9.30 – 9.50 Uhr</th><td>große Pause</td></tr>
+                  <tr><th scope="row">9.50 – 10.35 Uhr</th><td>3. Stunde</td></tr>
+                  <tr><th scope="row">10.35 – 11.20 Uhr</th><td>4. Stunde</td></tr>
+                  <tr><th scope="row">11.20 – 11.30 Uhr</th><td>kleine Pause</td></tr>
+                  <tr><th scope="row">11.30 – 12.15 Uhr</th><td>5. Stunde</td></tr>
+                  <tr><th scope="row">12.15 – 13.00 Uhr</th><td>6. Stunde</td></tr>
+                  <tr><th scope="row">14.00 – 15.30 Uhr</th><td>Nachmittagsunterricht</td></tr>
+                </tbody>
+              </table>
+              <div class="aushang_unten">
+                <a class="weiterlink" href="elternlotse.html#unterrichtszeiten">Alle Zeiten im Elternlotsen</a>
+              </div>
             </div>
-          </div>
-        </details>
+          </details>
 
-        <details class="kachel">
-          <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></svg></span>
-            <span><span class="kachel_titel">Ganztag und Mittagsbetreuung</span><span class="kachel_zusatz">Anmeldung und Telefon</span></span>
-          </summary>
-          <div class="kachel_inhalt">
-            <p>Die Anmeldung zum Ganztag läuft über das <a href="https://kita-planer.kdo.de/ismaning-elternportal/elternportal/de/">KITA-PORTAL der Gemeinde Ismaning</a>, bis zum Tag der Schuleinschreibung. Mittagsbetreuung: <a href="tel:+498996079925">089 960 799 25</a>.</p>
-            <div class="kachel_unten">
-              <a class="knopf" href="kontakt.html#ganztag">Ansprechpersonen</a>
-              <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/wir-ueber-uns/ganztag">Mehr zum Ganztag</a>
+          <details class="aushang_eintrag">
+            <summary>
+              <span class="aushang_titel">Ferien und Termine</span>
+              <span class="aushang_zusatz">nächste Ferien</span>
+            </summary>
+            <div class="aushang_inhalt">
+              <p><strong data-termin="ferien">Alle Ferien stehen in der Terminliste.</strong></p>
+              <div class="aushang_unten">
+                <a class="knopf" href="#termine">Zu den Terminen</a>
+                <a class="weiterlink" href="elternlotse.html#ferien">Ferien im Elternlotsen</a>
+              </div>
             </div>
-          </div>
-        </details>
+          </details>
 
-        <details class="kachel">
-          <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5.5C6.5 4.5 9.5 4.5 12 6c2.5-1.5 5.5-1.5 8-.5V18.5C17.5 17.5 14.5 17.5 12 19c-2.5-1.5-5.5-1.5-8-.5z"/><path d="M12 6v13"/></svg></span>
-            <span><span class="kachel_titel">Schuleinschreibung</span><span class="kachel_zusatz">Termin und Infos</span></span>
-          </summary>
-          <div class="kachel_inhalt">
-            <p><strong data-termin="einschreibung">Der Termin steht in der Terminliste.</strong></p>
-            <p><span data-termin="infoabend">Informationsabend für neue Erstklasseltern: siehe Terminliste.</span></p>
-            <div class="kachel_unten">
-              <a class="knopf" href="#termine">Zu den Terminen</a>
-              <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/35-infos-a-bis-z/s/731-schuleinschreibung">Mehr zur Einschreibung</a>
+          <details class="aushang_eintrag">
+            <summary>
+              <span class="aushang_titel">Ganztag und Mittagsbetreuung</span>
+              <span class="aushang_zusatz">Anmeldung und Telefon</span>
+            </summary>
+            <div class="aushang_inhalt">
+              <p>Die Anmeldung zum Ganztag läuft über das <a href="https://kita-planer.kdo.de/ismaning-elternportal/elternportal/de/">KITA-PORTAL der Gemeinde Ismaning</a>, bis zum Tag der Schuleinschreibung. Mittagsbetreuung: <a href="tel:+498996079925">089 960 799 25</a>.</p>
+              <div class="aushang_unten">
+                <a class="knopf" href="kontakt.html#ganztag">Ansprechpersonen</a>
+                <a class="weiterlink" href="elternlotse.html#ganztag">Mehr im Elternlotsen</a>
+              </div>
             </div>
-          </div>
-        </details>
+          </details>
 
-        <details class="kachel">
-          <summary>
-            <span class="kachel_symbol"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-            <span><span class="kachel_titel">Sekretariat erreichen</span><span class="kachel_zusatz">Telefon und Zeiten</span></span>
-          </summary>
-          <div class="kachel_inhalt">
-            <p>Montag bis Donnerstag 7.30 – 12.00 und 13.00 – 15.30 Uhr, Freitag 7.30 – 13.00 Uhr. Danach läuft der Anrufbeantworter.</p>
-            <div class="kachel_unten">
-              <a class="knopf" href="tel:+498996079910">089 960 799 10 anrufen</a>
-              <a class="weiterlink" href="kontakt.html">Alle Kontakte</a>
+          <details class="aushang_eintrag">
+            <summary>
+              <span class="aushang_titel">Schuleinschreibung</span>
+              <span class="aushang_zusatz">Termin und Infos</span>
+            </summary>
+            <div class="aushang_inhalt">
+              <p><strong data-termin="einschreibung">Der Termin steht in der Terminliste.</strong></p>
+              <p><span data-termin="infoabend">Informationsabend für neue Erstklasseltern: siehe Terminliste.</span></p>
+              <div class="aushang_unten">
+                <a class="knopf" href="#termine">Zu den Terminen</a>
+                <a class="weiterlink" href="elternlotse.html#einschreibung">Mehr im Elternlotsen</a>
+              </div>
             </div>
-          </div>
-        </details>
+          </details>
 
+          <details class="aushang_eintrag">
+            <summary>
+              <span class="aushang_titel">Sekretariat erreichen</span>
+              <span class="aushang_zusatz">Telefon und Zeiten</span>
+            </summary>
+            <div class="aushang_inhalt">
+              <p>Montag bis Donnerstag 7.30 – 12.00 und 13.00 – 15.30 Uhr, Freitag 7.30 – 13.00 Uhr. Danach läuft der Anrufbeantworter.</p>
+              <div class="aushang_unten">
+                <a class="knopf knopf_wichtig" href="tel:+498996079910">089 960 799 10 anrufen</a>
+                <a class="weiterlink" href="elternlotse.html#sekretariat">Mehr im Elternlotsen</a>
+              </div>
+            </div>
+          </details>
+
+        </div>
       </div>
+
+      <p class="zum_elternlotsen"><a class="knopf knopf_hell" href="elternlotse.html">Zum Elternlotsen</a></p>
+
     </div>
   </section>
 
   <!-- Aktuelle Berichte -->
-  <section id="berichte" class="abschnitt abschnitt_dunkel" aria-labelledby="titel_berichte">
+  <section id="berichte" class="abschnitt abschnitt_himmel" aria-labelledby="titel_berichte">
     <div class="inhalt">
       <div class="abschnitt_kopf">
         <h2 id="titel_berichte">Aus dem Schulleben</h2>
@@ -181,7 +188,7 @@
             <p class="bericht_datum">09. Dezember 2026</p>
             <h3>Waldweihnacht im Taxet</h3>
             <p>Ein ganz besonderer Vormittag erwartete die Klasse 1a: Mit Bollerwagen, Tee und selbst gebackenen Plätzchen ging es in den Taxet.</p>
-            <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/schulleben/905-waldweihnacht-im-taxet">Bericht lesen</a>
+            <button type="button" class="vorschaulink" data-vorschau>Bericht lesen</button>
           </div>
         </article>
 
@@ -190,7 +197,7 @@
           <p class="bericht_datum">07. Dezember 2026</p>
           <h3>Nikolaus bei den Camerlohern</h3>
           <p>Am Montag, den 7.12.2026, war der Nikolaus mit seinem Krampus in der Schule und beschenkte die einzelnen Klassen.</p>
-          <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/schulleben/904-nikolaus-bei-den-camerlohern">Bericht lesen</a>
+          <button type="button" class="vorschaulink" data-vorschau>Bericht lesen</button>
         </article>
 
         <article class="bericht">
@@ -198,16 +205,16 @@
           <p class="bericht_datum">03. Dezember 2026</p>
           <h3>Die Klasse 1a auf Entdeckungsreise im Kindermuseum München</h3>
           <p>Die Klasse besuchte die Mitmachausstellung „Iss was!“ rund um Riechen, Essen und Schmecken.</p>
-          <a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/schulleben/903-die-klasse-1a-auf-entdeckungsreise-im-kindermuseum-muenchen">Bericht lesen</a>
+          <button type="button" class="vorschaulink" data-vorschau>Bericht lesen</button>
         </article>
 
       </div>
-      <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/schulleben/schulleben-aktuell">Alle Berichte im Schulleben</a></p>
+      <p><button type="button" class="vorschaulink" data-vorschau>Alle Berichte im Schulleben</button></p>
     </div>
   </section>
 
   <!-- Nächste Termine -->
-  <section id="termine" class="abschnitt" aria-labelledby="titel_termine">
+  <section id="termine" class="abschnitt abschnitt_pfirsich" aria-labelledby="titel_termine">
     <div class="inhalt">
       <div class="abschnitt_kopf">
         <h2 id="titel_termine">Nächste Termine</h2>
@@ -216,13 +223,13 @@
       <ul id="terminliste" class="terminliste">
         <li><span class="termin_titel">Termine werden geladen.</span></li>
       </ul>
-      <p id="terminhinweis" hidden>Die Termine konnten hier nicht geladen werden. Alle Termine stehen auf der <a href="https://www.gscamerloher-ismaning.de/index.php/termine">Terminseite der Schule</a>.</p>
-      <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/termine">Alle Termine im Schuljahr 2026/2027</a></p>
+      <p id="terminhinweis" hidden>Die Termine konnten hier nicht geladen werden. Alle Termine stehen auf der <button type="button" class="vorschaulink" data-vorschau>Terminseite der Schule</button>.</p>
+      <p><button type="button" class="vorschaulink" data-vorschau>Alle Termine im Schuljahr 2026/2027</button></p>
     </div>
   </section>
 
   <!-- Profil -->
-  <section id="profil" class="abschnitt abschnitt_dunkel" aria-labelledby="titel_profil">
+  <section id="profil" class="abschnitt abschnitt_salbei" aria-labelledby="titel_profil">
     <div class="inhalt">
       <div class="abschnitt_kopf">
         <h2 id="titel_profil">Unsere Schule</h2>
@@ -233,7 +240,7 @@
           <img class="umweltblock_logo" src="bilder/eco-schools_rgb_germany.jpg" width="1000" height="998" alt="Logo Umweltschule in Europa">
           <h3>Umweltschule</h3>
           <p>Seit 2020 wurde die Schule mehrfach als „Umweltschule in Europa“ ausgezeichnet, zuletzt im Oktober 2024. Es geht um Umweltschutz, globale Verantwortung und die Erfahrung: Mein Handeln kann etwas bewirken.</p>
-          <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/37-infos-a-bis-z/u/677-umweltschule">Mehr zur Umweltschule</a></p>
+          <p><button type="button" class="vorschaulink" data-vorschau>Mehr zur Umweltschule</button></p>
         </div>
         <figure>
           <img class="umweltblock_foto" src="bilder/landart_hp.jpg" width="682" height="544" alt="Vier Kinder hocken hinter einem Kunstwerk aus Herbstlaub und Zweigen auf dem Pflaster">
@@ -245,19 +252,19 @@
         <div class="profilblock profilblock_ohnelogo">
           <h3>Schule im Aufbruch</h3>
           <p>Seit 2020 ist die Schule Pilotschule für „Ganztag_Bildung_Zukunft“, eine Initiative von Schule im Aufbruch.</p>
-          <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/23-infos-a-bis-z/g/650-ganztag-bildung-zukunft">Mehr dazu</a></p>
+          <p><button type="button" class="vorschaulink" data-vorschau>Mehr dazu</button></p>
         </div>
         <div class="profilblock">
           <img class="profilblock_logo" src="bilder/musikalische_grundschule_nur_bild.png" width="107" height="90" alt="Logo Musikalische Grundschule">
           <h3>Musikalische Grundschule</h3>
           <p>„Musik für alle“: ein Projekt der Schule mit der Musikschule Ismaning e.V.</p>
-          <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/29-infos-a-bis-z/m/53-musikalische-grundschule">Mehr dazu</a></p>
+          <p><button type="button" class="vorschaulink" data-vorschau>Mehr dazu</button></p>
         </div>
         <div class="profilblock">
           <img class="profilblock_logo" src="bilder/MIT_Schriftzug.jpg" width="366" height="226" alt="Schriftzug MIT! Mitdenken, Mitreden, Mitgestalten">
           <h3>Mitbestimmung</h3>
           <p>Die Kinder sollen von Anfang an mitreden und mitgestalten. Seit 2022 ist die Schule Satellitenschule für den Schulversuch „MIT! – Mitdenken, Mitreden, Mitgestalten“. Dazu kommen die Schulversammlungen in der Aula und das Scobees-Projekt.</p>
-          <p><a class="weiterlink" href="https://www.gscamerloher-ismaning.de/index.php/infos-a-bis-z/35-infos-a-bis-z/s/635-schulversammlung">Mehr zur Schulversammlung</a></p>
+          <p><button type="button" class="vorschaulink" data-vorschau>Mehr zur Schulversammlung</button></p>
         </div>
       </div>
     </div>
@@ -279,21 +286,30 @@
       <div>
         <h2>Seiten</h2>
         <ul class="fussliste">
+          <li><a href="elternlotse.html">Elternlotse</a></li>
           <li><a href="kontakt.html">Wer hilft bei was?</a></li>
-          <li><a href="https://www.gscamerloher-ismaning.de/index.php/impressum">Impressum</a></li>
-          <li><a href="https://www.gscamerloher-ismaning.de/index.php/datenschutz">Datenschutz</a></li>
+          <li><button type="button" class="vorschaulink" data-vorschau>Impressum</button></li>
+          <li><button type="button" class="vorschaulink" data-vorschau>Datenschutz</button></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
         </ul>
       </div>
       <div>
         <h2>Jetzige Webseite</h2>
-        <p><a href="https://www.gscamerloher-ismaning.de/">www.gscamerloher-ismaning.de</a></p>
+        <p><button type="button" class="vorschaulink" data-vorschau>www.gscamerloher-ismaning.de</button></p>
       </div>
     </div>
-    <p class="fuss_klein">Entwurf von Alexander Mäding, maeding.design. Schriften liegen lokal, es gibt kein Tracking.</p>
+    <p class="fuss_klein">Diese Webseite kommt ohne Tracking aus.</p>
   </div>
 </footer>
 
 <script src="termine.js"></script>
+
+<dialog class="vorschaufenster" id="vorschaufenster" aria-labelledby="vorschautext">
+  <p id="vorschautext">Diese Seite ist nur eine Vorschau. Impressum und Datenschutz folgen auf der fertigen Webseite.</p>
+  <form method="dialog">
+    <button class="knopf">Schließen</button>
+  </form>
+</dialog>
+<script src="vorschau.js"></script>
 </body>
 </html>

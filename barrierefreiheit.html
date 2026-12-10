@@ -24,7 +24,7 @@
     </a>
     <nav class="menue" aria-label="Hauptmenü">
       <a href="index.html">Start</a>
-      <a href="index.html#schnellhilfe">Für Eltern</a>
+      <a href="elternlotse.html">Elternlotse</a>
       <a href="index.html#berichte">Schulleben</a>
       <a href="index.html#termine">Termine</a>
       <a href="kontakt.html">Kontakt</a>
@@ -55,20 +55,29 @@
       <div>
         <h2>Seiten</h2>
         <ul class="fussliste">
+          <li><a href="elternlotse.html">Elternlotse</a></li>
           <li><a href="kontakt.html">Wer hilft bei was?</a></li>
-          <li><a href="https://www.gscamerloher-ismaning.de/index.php/impressum">Impressum</a></li>
-          <li><a href="https://www.gscamerloher-ismaning.de/index.php/datenschutz">Datenschutz</a></li>
+          <li><button type="button" class="vorschaulink" data-vorschau>Impressum</button></li>
+          <li><button type="button" class="vorschaulink" data-vorschau>Datenschutz</button></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
         </ul>
       </div>
       <div>
         <h2>Jetzige Webseite</h2>
-        <p><a href="https://www.gscamerloher-ismaning.de/">www.gscamerloher-ismaning.de</a></p>
+        <p><button type="button" class="vorschaulink" data-vorschau>www.gscamerloher-ismaning.de</button></p>
       </div>
     </div>
-    <p class="fuss_klein">Entwurf von Alexander Mäding, maeding.design. Schriften liegen lokal, es gibt kein Tracking.</p>
+    <p class="fuss_klein">Diese Webseite kommt ohne Tracking aus.</p>
   </div>
 </footer>
 
+
+<dialog class="vorschaufenster" id="vorschaufenster" aria-labelledby="vorschautext">
+  <p id="vorschautext">Diese Seite ist nur eine Vorschau. Impressum und Datenschutz folgen auf der fertigen Webseite.</p>
+  <form method="dialog">
+    <button class="knopf">Schließen</button>
+  </form>
+</dialog>
+<script src="vorschau.js"></script>
 </body>
 </html>
