@@ -559,3 +559,150 @@ p { margin: 0 0 1rem; }
 @media (max-width: 360px) {
   .menue a { padding: 0.45rem 0.25rem; font-size: 0.82rem; }
 }
+
+/* Barriere-Knopf unten rechts mit Menue fuer Schriftgroesse, Kontrast und Zeilenabstand */
+.barriere {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+.barriere_knopf {
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border-radius: 50%;
+  border: 3px solid var(--weiss);
+  background: var(--ziegel);
+  color: var(--weiss);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 12px rgba(51, 48, 43, 0.3);
+}
+.barriere_knopf svg { width: 30px; height: 30px; }
+.barriere_knopf:focus-visible, .barriere_menue button:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+.barriere_menue {
+  width: min(19rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 9rem);
+  overflow-y: auto;
+  background: var(--weiss);
+  color: var(--text);
+  border: 2px solid var(--linie);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem 1rem;
+  box-shadow: 0 8px 30px rgba(51, 48, 43, 0.25);
+  font-size: 1rem;
+}
+.barriere_menue[hidden] { display: none; }
+.barriere_kopf { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem; margin-bottom: 0.6rem; }
+.barriere_menue h2 { font-size: 1.2rem; margin: 0; }
+.barriere_zu {
+  background: none;
+  border: 0;
+  padding: 0.3rem 0.2rem;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--text);
+  text-decoration: underline;
+  cursor: pointer;
+}
+.barriere_schrift { border: 0; margin: 0 0 0.7rem; padding: 0; }
+.barriere_schrift legend { font-weight: 700; padding: 0; margin-bottom: 0.4rem; }
+.barriere_schrift button, .barriere_schalter, .barriere_zuruecksetzen {
+  font: inherit;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--creme);
+  border: 2px solid var(--linie);
+  border-radius: 10px;
+  padding: 0.45rem 0.5rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.barriere_schrift { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.barriere_schrift legend { flex: 0 0 100%; }
+.barriere_schrift button { flex: 1 1 0; }
+.barriere_schalter, .barriere_zuruecksetzen { display: block; width: 100%; text-align: left; margin-top: 0.4rem; }
+.barriere_schrift button[aria-pressed="true"], .barriere_schalter[aria-pressed="true"] {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--weiss);
+}
+.barriere_zuruecksetzen { background: none; border-color: transparent; text-decoration: underline; text-align: center; margin-top: 0.6rem; }
+
+/* Groessere Schrift ueber die Grundschrift, alles in rem waechst mit */
+html.schrift_gross { font-size: 125%; }
+html.schrift_sehr_gross { font-size: 150%; }
+
+html.zeilen_gross body, html.zeilen_gross p, html.zeilen_gross li, html.zeilen_gross td, html.zeilen_gross th, html.zeilen_gross dd {
+  line-height: 2;
+}
+
+/* Hoher Kontrast: Schwarz auf Weiss, Links unterstrichen, Knoepfe mit Rand */
+html.hoher_kontrast {
+  --creme: #FFFFFF;
+  --sand: #FFFFFF;
+  --pfirsich: #FFFFFF;
+  --honig-hell: #FFFFFF;
+  --ziegel: #000000;
+  --ziegel-dunkel: #000000;
+  --text: #000000;
+  --text-grau: #000000;
+  --weiss: #FFFFFF;
+  --linie: #000000;
+}
+html.hoher_kontrast a { text-decoration: underline; }
+html.hoher_kontrast .menue a, html.hoher_kontrast .knopf, html.hoher_kontrast .sprungmenue a { text-decoration: underline; }
+html.hoher_kontrast .willkommen_flaeche,
+html.hoher_kontrast .analyse_einstieg,
+html.hoher_kontrast .befund,
+html.hoher_kontrast .ziel,
+html.hoher_kontrast .hinweiskasten,
+html.hoher_kontrast .barriere_menue {
+  border: 2px solid #000000;
+}
+html.hoher_kontrast .fuss { border-top: 3px solid #000000; }
+html.hoher_kontrast .entwurfhinweis { border-bottom: 2px solid #000000; }
+html.hoher_kontrast .fuss_klein { color: #FFFFFF; border-top-color: #FFFFFF; }
+html.hoher_kontrast .willkommen .knopfreihe { border: 2px solid #000000; }
+html.hoher_kontrast .punkt { border: 2px solid #000000; }
+html.hoher_kontrast .barriere_knopf { background: #000000; color: #FFFFFF; border-color: #FFFFFF; box-shadow: 0 0 0 2px #000000; }
+
+/* Bei grosser Schrift darf das Menue umbrechen, lange Woerter werden getrennt */
+@media (max-width: 699px) and (orientation: portrait) {
+  html.schrift_gross .menue,
+  html.schrift_sehr_gross .menue {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.1rem 0.3rem;
+  }
+  html.schrift_gross .fussliste,
+  html.schrift_sehr_gross .fussliste {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+html.schrift_gross main,
+html.schrift_sehr_gross main,
+html.schrift_gross .fuss,
+html.schrift_sehr_gross .fuss {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+html.schrift_gross .fussraster > *,
+html.schrift_sehr_gross .fussraster > *,
+html.schrift_gross .kontaktraster > *,
+html.schrift_sehr_gross .kontaktraster > *,
+html.schrift_gross .profilraster > *,
+html.schrift_sehr_gross .profilraster > * {
+  min-width: 0;
+}
+.barriere_kopf { flex-wrap: wrap; }
+.knopf, .menue a, button { hyphens: manual; }
