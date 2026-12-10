@@ -107,13 +107,13 @@ p { margin: 0 0 1rem; }
 .logo_link {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.8rem;
   text-decoration: none;
   color: var(--text);
 }
-.logo_bild { width: 48px; height: 48px; object-fit: contain; flex: none; border-radius: 50%; box-shadow: 0 0 0 3px var(--weiss), 0 0 0 4px var(--linie); }
-.logo_text { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
-.logo_text span { display: block; font-family: "Sourcesans", sans-serif; font-weight: 400; font-size: 1rem; color: var(--text-grau); }
+.logo_bild { width: 52px; height: 52px; flex: none; border-radius: 50%; box-shadow: 0 2px 6px rgba(40, 60, 120, 0.18); }
+.logo_text { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+.logo_text span { display: block; margin-top: 0.15rem; font-family: "Sourcesans", sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-grau); }
 
 .menue { display: flex; flex-wrap: wrap; gap: 0.1rem 0.3rem; }
 .menue a {
@@ -275,7 +275,7 @@ p { margin: 0 0 1rem; }
 @media (min-width: 1000px) {
   .willkommen_flaeche { grid-template-columns: 1fr 1.1fr; gap: 2.5rem; padding: 2.4rem; }
   .willkommen_text h1 { font-size: 3rem; }
-  .logo_bild { width: 54px; height: 54px; }
+  .logo_bild { width: 58px; height: 58px; }
   .logo_text { font-size: 1.4rem; }
   .fussraster { grid-template-columns: 2fr 1fr 1fr; }
   .abschnitt { padding: 3rem 0; }
@@ -416,13 +416,12 @@ p { margin: 0 0 1rem; }
   .menue { flex-wrap: nowrap; justify-content: space-between; width: 100%; gap: 0; }
   .menue a { padding: 0.5rem 0.4rem; font-size: 0.9rem; }
 
-  /* Kopfbereich: Foto oben, Text und Buttons darunter */
+  /* Kopfbereich: Text und Buttons oben, ganzes Foto mit Rand darunter */
   .willkommen { padding-bottom: 1.2rem; }
-  .willkommen_flaeche { padding: 0; gap: 0; overflow: hidden; border-radius: 22px; }
-  .willkommen_bild { order: -1; }
-  .willkommen_bild img { display: block; height: 220px; object-fit: cover; object-position: 50% 70%; border-radius: 0; }
-  .willkommen_bild figcaption { margin: 0; padding: 0.35rem 1.1rem 0; font-size: 0.85rem; }
-  .willkommen_text { padding: 0.8rem 1.1rem 1.3rem; }
+  .willkommen_flaeche { padding: 1.1rem 1.1rem 1rem; gap: 1.1rem; border-radius: 22px; }
+  .willkommen_bild img { display: block; height: auto; border-radius: 14px; }
+  .willkommen_bild figcaption { margin: 0.4rem 0 0; font-size: 0.85rem; }
+  .willkommen_text { padding: 0.2rem 0 0; }
   .kleinzeile { font-size: 0.85rem; margin-bottom: 0.3rem; }
   .willkommen_text h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
   .willkommen_text p { font-size: 1rem; margin-bottom: 0; }
@@ -539,4 +538,9 @@ p { margin: 0 0 1rem; }
   .fussliste li { margin-bottom: 0; }
   .fussliste a { padding: 0.35rem 0; }
   .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; }
+}
+
+/* Ganz schmale Handys: Menue passt in eine Zeile */
+@media (max-width: 360px) {
+  .menue a { padding: 0.45rem 0.25rem; font-size: 0.82rem; }
 }
