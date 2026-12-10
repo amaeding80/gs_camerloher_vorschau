@@ -416,7 +416,7 @@ p { margin: 0 0 1rem; }
   .menue { flex-wrap: nowrap; justify-content: space-between; width: 100%; gap: 0; }
   .menue a { padding: 0.5rem 0.4rem; font-size: 0.9rem; }
 
-  /* Kopfbereich wie bei der Land Harz Praxis: Foto im Rahmen oben, Text direkt darunter,
+  /* Kopfbereich: Foto im Rahmen oben, Text direkt darunter,
      die zwei Knoepfe bleiben unten am Bildschirm stehen */
   .willkommen { padding-bottom: 1rem; }
   .willkommen_flaeche { padding: 0.5rem; gap: 0.7rem; border-radius: 20px; }
