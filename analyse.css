@@ -125,8 +125,9 @@
 /* Ziele */
 .zielraster { display: grid; grid-template-columns: 1fr; gap: 0.9rem; margin-bottom: 1.2rem; }
 .ziel { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 0.9rem 1rem 1rem; margin: 0; min-width: 0; }
-.ziel legend { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 1.15rem; padding: 0 0.3rem; }
-.ziel p { margin: 0 0 0.7rem; color: var(--text-grau); }
+/* Überschrift in die Karte statt auf den Rahmen */
+.ziel legend { float: left; width: 100%; font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 1.15rem; padding: 0; margin-bottom: 0.4rem; }
+.ziel p { clear: both; margin: 0 0 0.7rem; color: var(--text-grau); }
 .stufen { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .stufen label { display: block; }
 .stufen input { position: absolute; opacity: 0; width: 1px; height: 1px; }
