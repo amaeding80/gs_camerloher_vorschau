@@ -367,7 +367,9 @@ p { margin: 0 0 1rem; }
   color: inherit;
   text-decoration: underline;
   cursor: pointer;
+  display: inline-block;
 }
+.vorschaulink_fliess { display: inline; }
 .vorschaulink:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 
 .vorschaufenster {
@@ -409,13 +411,25 @@ p { margin: 0 0 1rem; }
   .aushang_spalten { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
 }
 
-/* Handy im Hochformat: Menü in einer Zeile, Fragen zum Wischen */
+/* Handy im Hochformat: Foto als Streifen, Fragen und Berichte zum Wischen */
 @media (max-width: 699px) and (orientation: portrait) {
   .menue { flex-wrap: nowrap; justify-content: space-between; width: 100%; gap: 0; }
   .menue a { padding: 0.5rem 0.4rem; font-size: 0.9rem; }
-  .willkommen_text h1 { font-size: 2rem; }
-  .willkommen_text p { font-size: 1.1rem; }
-  .knopfreihe { gap: 0.6rem; }
+
+  /* Kopfbereich: Foto oben, Text und Buttons darunter */
+  .willkommen { padding-bottom: 1.2rem; }
+  .willkommen_flaeche { padding: 0; gap: 0; overflow: hidden; border-radius: 22px; }
+  .willkommen_bild { order: -1; }
+  .willkommen_bild img { display: block; height: 220px; object-fit: cover; object-position: 50% 70%; border-radius: 0; }
+  .willkommen_bild figcaption { margin: 0; padding: 0.35rem 1.1rem 0; font-size: 0.85rem; }
+  .willkommen_text { padding: 0.8rem 1.1rem 1.3rem; }
+  .kleinzeile { font-size: 0.85rem; margin-bottom: 0.3rem; }
+  .willkommen_text h1 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+  .willkommen_text p { font-size: 1rem; margin-bottom: 0; }
+  .knopfreihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: 1rem; }
+  .knopfreihe .knopf { padding: 0.55rem 0.4rem; text-align: center; font-size: 0.9rem; }
+
+  /* Wischbereiche */
   .wischhinweis { display: block; color: var(--text-grau); font-size: 0.95rem; margin: 0.9rem 0 0.3rem; }
   .aushang_spalten {
     display: flex;
@@ -425,11 +439,41 @@ p { margin: 0 0 1rem; }
     scrollbar-width: thin;
     padding-bottom: 0.6rem;
   }
-  .aushang_seite { display: block; flex: none; width: 84%; scroll-snap-align: start; }
+  .aushang_seite { display: block; flex: none; width: 88%; scroll-snap-align: start; }
+  .aushang_seite:nth-child(2) { width: 100%; }
+  .aushang_seite:nth-child(3) { display: none; }
   .aushang_eintrag { padding-right: 0; }
+
+  /* Berichte als Karten zum Wischen */
+  .berichtraster {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    padding-bottom: 0.8rem;
+  }
+  .bericht { flex: none; width: 80%; scroll-snap-align: start; background: var(--weiss); border-radius: var(--radius); overflow: hidden; }
+  .bericht_bild { display: block; height: 190px; object-fit: cover; object-position: 50% 30%; border-radius: 0; }
+  .bericht_text { padding: 0.2rem 1rem 1.1rem; }
+  .bericht_gross h3, .bericht h3 { font-size: 1.2rem; }
+  .bericht .vorschaulink {
+    display: inline-block;
+    line-height: 1.6;
+    border: 2px solid var(--text);
+    border-radius: 999px;
+    padding: 0.4rem 1.1rem;
+    min-height: 44px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* Unsere Schule: Foto zuerst, flacher */
+  .umweltblock figure { order: -1; }
+  .umweltblock_foto { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0%; }
 }
 
-/* Handy im Querformat: Foto neben dem Text, Fragen zum Wischen */
+/* Handy im Querformat: Foto neben dem Text, Listen und Karten in Spalten */
 @media (orientation: landscape) and (max-height: 500px) {
   .kopf_zeile { padding-top: 0.5rem; padding-bottom: 0.4rem; }
   .menue a { padding: 0.4rem 0.55rem; min-height: 40px; }
@@ -438,15 +482,24 @@ p { margin: 0 0 1rem; }
   .willkommen_text h1 { font-size: 2rem; }
   .willkommen_text p { font-size: 1.1rem; }
   .abschnitt { padding: 2rem 0; }
-  .wischhinweis { display: block; color: var(--text-grau); font-size: 0.95rem; margin: 0.9rem 0 0.3rem; }
-  .aushang_spalten {
-    display: flex;
-    gap: 2rem;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
-    padding-bottom: 0.6rem;
-  }
-  .aushang_seite { display: block; flex: none; width: 44%; scroll-snap-align: start; }
-  .aushang_eintrag { padding-right: 0; }
+  .aushang_spalten { grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+  .berichtraster { grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .bericht_gross { grid-column: auto; display: block; }
+  .bericht_bild { height: 150px; object-fit: cover; object-position: 50% 30%; }
+  .bericht_gross h3, .bericht h3 { font-size: 1.15rem; }
+  .umweltblock { grid-template-columns: 1fr 1fr; align-items: center; padding: 1.4rem; }
+  .profilraster { grid-template-columns: repeat(3, 1fr); }
+  .kontaktraster { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Ganz kleine Handys im Hochformat */
+@media (max-width: 380px) and (orientation: portrait) {
+  .knopfreihe .knopf { font-size: 0.82rem; padding: 0.55rem 0.2rem; }
+}
+
+/* Tablet im Hochformat: Text und Foto im Kopfbereich nebeneinander */
+@media (min-width: 700px) and (max-width: 999px) and (orientation: portrait) {
+  .willkommen_flaeche { grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: center; }
+  .willkommen_text h1 { font-size: 2.1rem; }
+  .willkommen_text p { font-size: 1.1rem; }
 }
