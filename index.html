@@ -44,7 +44,7 @@
           <h1>Willkommen an der Camerloher Grundschule</h1>
           <p>Schön, dass Sie da sind. Hier finden Sie schnell, was Sie für den Schulalltag brauchen.</p>
           <div class="knopfreihe">
-            <a class="knopf knopf_wichtig" href="https://edoop.de">Kind krankmelden</a>
+            <button type="button" class="knopf knopf_wichtig" data-vorschau>Kind krankmelden</button>
             <a class="knopf knopf_umriss" href="tel:+498996079910">Sekretariat anrufen</a>
           </div>
         </div>
@@ -65,106 +65,107 @@
       </div>
       <div class="aushang">
 
-        <details class="aushang_wichtig">
-          <summary>
-            <span class="wichtig_marke">Wichtig</span>
-            <span class="aushang_titel">Kind krankmelden</span>
-            <span class="aushang_zusatz">bis 8 Uhr, in edoop</span>
-          </summary>
-          <div class="aushang_inhalt">
-            <p>Bitte <strong>bis spätestens 8.00 Uhr</strong>. Am einfachsten in der edoop-App, auch gleich für mehrere Tage.</p>
-            <div class="aushang_unten">
-              <a class="knopf knopf_wichtig" href="https://edoop.de">In edoop melden</a>
-              <a class="weiterlink" href="elternlotse.html#krankmelden">Alles zur Krankmeldung im Elternlotsen</a>
-            </div>
+        <div class="krankhinweis">
+          <p>Ihr Kind ist krank? Bitte <strong>bis spätestens 8.00 Uhr</strong> melden, am einfachsten in der edoop-App, auch gleich für mehrere Tage.</p>
+          <div class="aushang_unten">
+            <button type="button" class="knopf knopf_wichtig" data-vorschau>In edoop melden</button>
+            <a class="weiterlink" href="elternlotse.html#krankmelden">Alles zur Krankmeldung im Elternlotsen</a>
           </div>
-        </details>
+        </div>
+
+        <p class="wischhinweis">Nach links wischen für weitere Themen</p>
 
         <div class="aushang_spalten">
 
-          <details class="aushang_eintrag">
-            <summary>
-              <span class="aushang_titel">Unterrichtszeiten</span>
-              <span class="aushang_zusatz">Schulhaus öffnet 7.45 Uhr</span>
-            </summary>
-            <div class="aushang_inhalt">
-              <p>Das Schulhaus öffnet um <strong>7.45 Uhr</strong>. Die 1. Stunde beginnt um 8.00 Uhr.</p>
-              <table class="zeitentabelle">
-                <tbody>
-                  <tr><th scope="row">7.45 – 8.00 Uhr</th><td>Vorviertelstunde</td></tr>
-                  <tr><th scope="row">8.00 – 8.45 Uhr</th><td>1. Stunde</td></tr>
-                  <tr><th scope="row">8.45 – 9.30 Uhr</th><td>2. Stunde</td></tr>
-                  <tr><th scope="row">9.30 – 9.50 Uhr</th><td>große Pause</td></tr>
-                  <tr><th scope="row">9.50 – 10.35 Uhr</th><td>3. Stunde</td></tr>
-                  <tr><th scope="row">10.35 – 11.20 Uhr</th><td>4. Stunde</td></tr>
-                  <tr><th scope="row">11.20 – 11.30 Uhr</th><td>kleine Pause</td></tr>
-                  <tr><th scope="row">11.30 – 12.15 Uhr</th><td>5. Stunde</td></tr>
-                  <tr><th scope="row">12.15 – 13.00 Uhr</th><td>6. Stunde</td></tr>
-                  <tr><th scope="row">14.00 – 15.30 Uhr</th><td>Nachmittagsunterricht</td></tr>
-                </tbody>
-              </table>
-              <div class="aushang_unten">
-                <a class="weiterlink" href="elternlotse.html#unterrichtszeiten">Alle Zeiten im Elternlotsen</a>
+          <div class="aushang_seite">
+            <details class="aushang_eintrag">
+              <summary>
+                <span class="aushang_titel">Unterrichtszeiten</span>
+                <span class="aushang_zusatz">Schulhaus öffnet 7.45 Uhr</span>
+              </summary>
+              <div class="aushang_inhalt">
+                <p>Das Schulhaus öffnet um <strong>7.45 Uhr</strong>. Die 1. Stunde beginnt um 8.00 Uhr.</p>
+                <table class="zeitentabelle">
+                  <tbody>
+                    <tr><th scope="row">7.45 – 8.00 Uhr</th><td>Vorviertelstunde</td></tr>
+                    <tr><th scope="row">8.00 – 8.45 Uhr</th><td>1. Stunde</td></tr>
+                    <tr><th scope="row">8.45 – 9.30 Uhr</th><td>2. Stunde</td></tr>
+                    <tr><th scope="row">9.30 – 9.50 Uhr</th><td>große Pause</td></tr>
+                    <tr><th scope="row">9.50 – 10.35 Uhr</th><td>3. Stunde</td></tr>
+                    <tr><th scope="row">10.35 – 11.20 Uhr</th><td>4. Stunde</td></tr>
+                    <tr><th scope="row">11.20 – 11.30 Uhr</th><td>kleine Pause</td></tr>
+                    <tr><th scope="row">11.30 – 12.15 Uhr</th><td>5. Stunde</td></tr>
+                    <tr><th scope="row">12.15 – 13.00 Uhr</th><td>6. Stunde</td></tr>
+                    <tr><th scope="row">14.00 – 15.30 Uhr</th><td>Nachmittagsunterricht</td></tr>
+                  </tbody>
+                </table>
+                <div class="aushang_unten">
+                  <a class="weiterlink" href="elternlotse.html#unterrichtszeiten">Alle Zeiten im Elternlotsen</a>
+                </div>
               </div>
-            </div>
-          </details>
+            </details>
 
-          <details class="aushang_eintrag">
-            <summary>
-              <span class="aushang_titel">Ferien und Termine</span>
-              <span class="aushang_zusatz">nächste Ferien</span>
-            </summary>
-            <div class="aushang_inhalt">
-              <p><strong data-termin="ferien">Alle Ferien stehen in der Terminliste.</strong></p>
-              <div class="aushang_unten">
-                <a class="knopf" href="#termine">Zu den Terminen</a>
-                <a class="weiterlink" href="elternlotse.html#ferien">Ferien im Elternlotsen</a>
+            <details class="aushang_eintrag">
+              <summary>
+                <span class="aushang_titel">Ferien und Termine</span>
+                <span class="aushang_zusatz">nächste Ferien</span>
+              </summary>
+              <div class="aushang_inhalt">
+                <p><strong data-termin="ferien">Alle Ferien stehen in der Terminliste.</strong></p>
+                <div class="aushang_unten">
+                  <a class="knopf" href="#termine">Zu den Terminen</a>
+                  <a class="weiterlink" href="elternlotse.html#ferien">Ferien im Elternlotsen</a>
+                </div>
               </div>
-            </div>
-          </details>
+            </details>
+          </div>
 
-          <details class="aushang_eintrag">
-            <summary>
-              <span class="aushang_titel">Ganztag und Mittagsbetreuung</span>
-              <span class="aushang_zusatz">Anmeldung und Telefon</span>
-            </summary>
-            <div class="aushang_inhalt">
-              <p>Die Anmeldung zum Ganztag läuft über das <a href="https://kita-planer.kdo.de/ismaning-elternportal/elternportal/de/">KITA-PORTAL der Gemeinde Ismaning</a>, bis zum Tag der Schuleinschreibung. Mittagsbetreuung: <a href="tel:+498996079925">089 960 799 25</a>.</p>
-              <div class="aushang_unten">
-                <a class="knopf" href="kontakt.html#ganztag">Ansprechpersonen</a>
-                <a class="weiterlink" href="elternlotse.html#ganztag">Mehr im Elternlotsen</a>
+          <div class="aushang_seite">
+            <details class="aushang_eintrag">
+              <summary>
+                <span class="aushang_titel">Ganztag und Mittagsbetreuung</span>
+                <span class="aushang_zusatz">Anmeldung und Telefon</span>
+              </summary>
+              <div class="aushang_inhalt">
+                <p>Die Anmeldung zum Ganztag läuft über das <button type="button" class="vorschaulink" data-vorschau>KITA-PORTAL der Gemeinde Ismaning</button>, bis zum Tag der Schuleinschreibung. Mittagsbetreuung: <a href="tel:+498996079925">089 960 799 25</a>.</p>
+                <div class="aushang_unten">
+                  <a class="knopf" href="kontakt.html#ganztag">Ansprechpersonen</a>
+                  <a class="weiterlink" href="elternlotse.html#ganztag">Mehr im Elternlotsen</a>
+                </div>
               </div>
-            </div>
-          </details>
+            </details>
 
-          <details class="aushang_eintrag">
-            <summary>
-              <span class="aushang_titel">Schuleinschreibung</span>
-              <span class="aushang_zusatz">Termin und Infos</span>
-            </summary>
-            <div class="aushang_inhalt">
-              <p><strong data-termin="einschreibung">Der Termin steht in der Terminliste.</strong></p>
-              <p><span data-termin="infoabend">Informationsabend für neue Erstklasseltern: siehe Terminliste.</span></p>
-              <div class="aushang_unten">
-                <a class="knopf" href="#termine">Zu den Terminen</a>
-                <a class="weiterlink" href="elternlotse.html#einschreibung">Mehr im Elternlotsen</a>
+            <details class="aushang_eintrag">
+              <summary>
+                <span class="aushang_titel">Schuleinschreibung</span>
+                <span class="aushang_zusatz">Termin und Infos</span>
+              </summary>
+              <div class="aushang_inhalt">
+                <p><strong data-termin="einschreibung">Der Termin steht in der Terminliste.</strong></p>
+                <p><span data-termin="infoabend">Informationsabend für neue Erstklasseltern: siehe Terminliste.</span></p>
+                <div class="aushang_unten">
+                  <a class="knopf" href="#termine">Zu den Terminen</a>
+                  <a class="weiterlink" href="elternlotse.html#einschreibung">Mehr im Elternlotsen</a>
+                </div>
               </div>
-            </div>
-          </details>
+            </details>
+          </div>
 
-          <details class="aushang_eintrag">
-            <summary>
-              <span class="aushang_titel">Sekretariat erreichen</span>
-              <span class="aushang_zusatz">Telefon und Zeiten</span>
-            </summary>
-            <div class="aushang_inhalt">
-              <p>Montag bis Donnerstag 7.30 – 12.00 und 13.00 – 15.30 Uhr, Freitag 7.30 – 13.00 Uhr. Danach läuft der Anrufbeantworter.</p>
-              <div class="aushang_unten">
-                <a class="knopf knopf_wichtig" href="tel:+498996079910">089 960 799 10 anrufen</a>
-                <a class="weiterlink" href="elternlotse.html#sekretariat">Mehr im Elternlotsen</a>
+          <div class="aushang_seite">
+            <details class="aushang_eintrag">
+              <summary>
+                <span class="aushang_titel">Sekretariat erreichen</span>
+                <span class="aushang_zusatz">Telefon und Zeiten</span>
+              </summary>
+              <div class="aushang_inhalt">
+                <p>Montag bis Donnerstag 7.30 – 12.00 und 13.00 – 15.30 Uhr, Freitag 7.30 – 13.00 Uhr. Danach läuft der Anrufbeantworter.</p>
+                <div class="aushang_unten">
+                  <a class="knopf knopf_wichtig" href="tel:+498996079910">089 960 799 10 anrufen</a>
+                  <a class="weiterlink" href="elternlotse.html#sekretariat">Mehr im Elternlotsen</a>
+                </div>
               </div>
-            </div>
-          </details>
+            </details>
+          </div>
 
         </div>
       </div>
@@ -305,7 +306,7 @@
 <script src="termine.js"></script>
 
 <dialog class="vorschaufenster" id="vorschaufenster" aria-labelledby="vorschautext">
-  <p id="vorschautext">Diese Seite ist nur eine Vorschau. Impressum und Datenschutz folgen auf der fertigen Webseite.</p>
+  <p id="vorschautext">Das ist in der Vorschau nur ein Platzhalter. Auf der fertigen Webseite führt dieser Link zur richtigen Seite.</p>
   <form method="dialog">
     <button class="knopf">Schließen</button>
   </form>

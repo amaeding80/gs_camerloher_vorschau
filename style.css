@@ -107,11 +107,11 @@ p { margin: 0 0 1rem; }
 .logo_link {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 1rem;
   text-decoration: none;
   color: var(--text);
 }
-.logo_bild { width: 60px; height: auto; flex: none; }
+.logo_bild { width: 48px; height: 48px; object-fit: contain; flex: none; border-radius: 50%; box-shadow: 0 0 0 3px var(--weiss), 0 0 0 4px var(--linie); }
 .logo_text { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-size: 1.25rem; font-weight: 600; line-height: 1.2; }
 .logo_text span { display: block; font-family: "Sourcesans", sans-serif; font-weight: 400; font-size: 1rem; color: var(--text-grau); }
 
@@ -138,7 +138,6 @@ p { margin: 0 0 1rem; }
   border-radius: 28px;
   padding: 1.25rem;
 }
-.willkommen_bild { order: -1; }
 .willkommen_bild img { width: 100%; border-radius: 20px;  }
 .willkommen_bild figcaption { font-size: 0.95rem; color: var(--text-grau); margin-top: 0.5rem; }
 .willkommen_bild { margin: 0; }
@@ -158,6 +157,10 @@ p { margin: 0 0 1rem; }
   min-height: 48px;
   border-radius: 999px;
   border: 2px solid var(--text);
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  cursor: pointer;
 }
 .knopf:hover { background: var(--text); border-color: var(--text); color: var(--weiss); }
 .knopf_hell { background: transparent; color: var(--text); border-color: var(--text-grau); }
@@ -168,15 +171,6 @@ p { margin: 0 0 1rem; }
 .abschnitt_sand { background: var(--sand); }
 .abschnitt_kopf { margin-bottom: 1.4rem; }
 .abschnitt_kopf p { color: var(--text-grau); max-width: 38rem; }
-.abschnitt_kopf h2::after {
-  content: "";
-  display: block;
-  width: 44px;
-  height: 4px;
-  border-radius: 2px;
-  background: var(--honig);
-  margin-top: 0.6rem;
-}
 
 .weiterlink { font-weight: 600; }
 
@@ -280,9 +274,8 @@ p { margin: 0 0 1rem; }
 /* Desktop */
 @media (min-width: 1000px) {
   .willkommen_flaeche { grid-template-columns: 1fr 1.1fr; gap: 2.5rem; padding: 2.4rem; }
-  .willkommen_bild { order: 0; }
   .willkommen_text h1 { font-size: 3rem; }
-  .logo_bild { width: 68px; }
+  .logo_bild { width: 54px; height: 54px; }
   .logo_text { font-size: 1.4rem; }
   .fussraster { grid-template-columns: 2fr 1fr 1fr; }
   .abschnitt { padding: 3rem 0; }
@@ -292,7 +285,7 @@ p { margin: 0 0 1rem; }
 @media (max-width: 400px) {
   .inhalt { padding: 0 1rem; }
   .willkommen_flaeche { padding: 1rem; border-radius: 22px; }
-  .logo_bild { width: 50px; }
+  .logo_bild { width: 44px; height: 44px; }
   .logo_text { font-size: 1.1rem; }
   .menue a { padding: 0.5rem 0.55rem; font-size: 1rem; }
 }
@@ -306,20 +299,11 @@ p { margin: 0 0 1rem; }
 /* Aushang auf der Startseite: zweispaltige Liste wie am Schwarzen Brett */
 .aushang { border-top: 2px solid var(--text); }
 
-.aushang_wichtig {
-  background: var(--pfirsich);
-  border-left: 6px solid var(--ziegel);
-  border-bottom: 1px solid var(--linie);
-  padding: 0.3rem 1.2rem 0.3rem 1.4rem;
-}
-.wichtig_marke {
-  display: block;
-  font-size: 0.9rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ziegel-dunkel);
-}
+.krankhinweis { border-bottom: 1px solid var(--linie); padding: 1.1rem 0 1rem; }
+.krankhinweis p { font-size: 1.15rem; margin-bottom: 0.7rem; max-width: 44rem; }
+
+.wischhinweis { display: none; }
+.aushang_seite { display: contents; }
 
 .aushang_spalten {
   display: grid;
@@ -334,20 +318,20 @@ p { margin: 0 0 1rem; }
 .aushang summary {
   cursor: pointer;
   list-style: none;
-  padding: 0.9rem 2rem 0.9rem 0;
+  padding: 0.9rem 0 0.9rem 1.5rem;
   position: relative;
 }
 .aushang summary::-webkit-details-marker { display: none; }
-.aushang summary::after {
-  content: "+";
+.aushang summary::before {
+  content: "";
   position: absolute;
-  right: 0.3rem;
-  top: 0.8rem;
-  font-size: 1.6rem;
-  line-height: 1;
-  color: var(--text-grau);
+  left: 0.2rem;
+  top: 1.35rem;
+  border-left: 7px solid var(--text-grau);
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
 }
-.aushang details[open] summary::after { content: "\2212"; }
+.aushang details[open] summary::before { transform: rotate(90deg); }
 
 .aushang_titel {
   display: block;
@@ -356,9 +340,8 @@ p { margin: 0 0 1rem; }
   font-weight: 600;
   line-height: 1.25;
 }
-.aushang_wichtig .aushang_titel { font-size: 1.7rem; }
 .aushang_zusatz { display: block; color: var(--text-grau); }
-.aushang_inhalt { padding: 0 0 1.2rem; }
+.aushang_inhalt { padding: 0 0 1.2rem 1.5rem; }
 .aushang_inhalt p { margin-bottom: 0.7rem; }
 .aushang_unten {
   display: flex;
@@ -424,5 +407,46 @@ p { margin: 0 0 1rem; }
 
 @media (min-width: 700px) {
   .aushang_spalten { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
-  .aushang_wichtig { padding-left: 1.8rem; }
+}
+
+/* Handy im Hochformat: Menü in einer Zeile, Fragen zum Wischen */
+@media (max-width: 699px) and (orientation: portrait) {
+  .menue { flex-wrap: nowrap; justify-content: space-between; width: 100%; gap: 0; }
+  .menue a { padding: 0.5rem 0.4rem; font-size: 0.9rem; }
+  .willkommen_text h1 { font-size: 2rem; }
+  .willkommen_text p { font-size: 1.1rem; }
+  .knopfreihe { gap: 0.6rem; }
+  .wischhinweis { display: block; color: var(--text-grau); font-size: 0.95rem; margin: 0.9rem 0 0.3rem; }
+  .aushang_spalten {
+    display: flex;
+    gap: 1.2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    padding-bottom: 0.6rem;
+  }
+  .aushang_seite { display: block; flex: none; width: 84%; scroll-snap-align: start; }
+  .aushang_eintrag { padding-right: 0; }
+}
+
+/* Handy im Querformat: Foto neben dem Text, Fragen zum Wischen */
+@media (orientation: landscape) and (max-height: 500px) {
+  .kopf_zeile { padding-top: 0.5rem; padding-bottom: 0.4rem; }
+  .menue a { padding: 0.4rem 0.55rem; min-height: 40px; }
+  .willkommen { padding-bottom: 1rem; }
+  .willkommen_flaeche { grid-template-columns: 1fr 1fr; gap: 1.5rem; padding: 1.2rem; align-items: center; }
+  .willkommen_text h1 { font-size: 2rem; }
+  .willkommen_text p { font-size: 1.1rem; }
+  .abschnitt { padding: 2rem 0; }
+  .wischhinweis { display: block; color: var(--text-grau); font-size: 0.95rem; margin: 0.9rem 0 0.3rem; }
+  .aushang_spalten {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    padding-bottom: 0.6rem;
+  }
+  .aushang_seite { display: block; flex: none; width: 44%; scroll-snap-align: start; }
+  .aushang_eintrag { padding-right: 0; }
 }
