@@ -1,0 +1,275 @@
+/* Grundschule Camerloherstraße Ismaning - Vorschau */
+
+@font-face {
+  font-family: "Quellsans";
+  src: url("schrift/SourceSans3.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Farben: Blau und Gelb aus dem Logo (Sonne), Grün für die Umweltschule */
+:root {
+  --blau-logo: #4470C4;
+  --blau-dunkel: #1E3F7A;
+  --blau-knopf: #264F9E;
+  --blau-tiefe: #142B55;
+  --blau-hell: #EEF3FB;
+  --gelb-logo: #FCE400;
+  --gelb-hell: #FFF8BF;
+  --gruen-hell: #EAF4E6;
+  --gruen-rand: #9CC98C;
+  --gruen-text: #2E6A24;
+  --text: #1B2A41;
+  --text-grau: #4A5568;
+  --linie: #D5DEEE;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Quellsans", "Segoe UI", Arial, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--text);
+  background: #FFFFFF;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--blau-knopf); }
+a:hover { color: var(--blau-dunkel); }
+
+a:focus-visible, summary:focus-visible, .knopf:focus-visible {
+  outline: 3px solid var(--blau-dunkel);
+  outline-offset: 3px;
+}
+
+h1, h2, h3 { color: var(--blau-dunkel); line-height: 1.2; margin: 0 0 0.6rem; }
+h1 { font-size: 2rem; font-weight: 800; }
+h2 { font-size: 1.6rem; font-weight: 700; }
+h3 { font-size: 1.25rem; font-weight: 700; }
+p { margin: 0 0 0.8rem; }
+
+.inhalt {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.sprunglink {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--blau-dunkel);
+  color: #FFFFFF;
+  padding: 0.6rem 1rem;
+  z-index: 10;
+}
+.sprunglink:focus { left: 0; }
+
+/* Hinweis, dass es nur ein Entwurf ist */
+.entwurfhinweis {
+  background: var(--gelb-hell);
+  color: var(--blau-dunkel);
+  font-size: 0.95rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #EBDD66;
+}
+.entwurfhinweis p { margin: 0; }
+
+/* Kopf */
+.kopf { border-bottom: 4px solid var(--gelb-logo); background: #FFFFFF; }
+.kopf_zeile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1.5rem;
+  padding-top: 0.8rem;
+  padding-bottom: 0.6rem;
+}
+.logo_link {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none;
+  color: var(--blau-dunkel);
+}
+.logo_bild { width: 64px; height: auto; flex: none; }
+.logo_text { font-size: 1.3rem; font-weight: 800; line-height: 1.15; }
+.logo_text span { display: block; font-weight: 600; font-size: 1rem; color: var(--text-grau); }
+
+.menue { display: flex; flex-wrap: wrap; gap: 0.2rem 0.4rem; }
+.menue a {
+  display: inline-block;
+  padding: 0.55rem 0.8rem;
+  min-height: 44px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--blau-dunkel);
+}
+.menue a:hover { background: var(--blau-hell); }
+.menue a[aria-current="page"] { background: var(--gelb-hell); box-shadow: inset 0 -3px 0 var(--gelb-logo); }
+
+/* Einleitung */
+.einstieg { padding: 1.8rem 0 0.4rem; }
+.einstieg p { font-size: 1.2rem; color: var(--text-grau); max-width: 40rem; }
+
+.abschnitt { padding: 1.8rem 0; }
+.abschnitt_blau { background: var(--blau-hell); }
+.abschnitt_oben { padding-top: 0.4rem; }
+
+/* Kacheln der Eltern-Schnellhilfe */
+.kachelraster {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.kachel {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid var(--linie);
+  border-top: 5px solid var(--gelb-logo);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem 1.2rem;
+}
+.kachel h3 { font-size: 1.35rem; }
+.kachel_antwort { font-size: 1.1rem; }
+.kachel_antwort strong { color: var(--blau-dunkel); }
+.kachel_unten { margin-top: auto; padding-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
+
+.knopf {
+  display: inline-block;
+  background: var(--blau-knopf);
+  color: #FFFFFF;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.65rem 1.1rem;
+  min-height: 44px;
+  border-radius: var(--radius);
+}
+.knopf:hover { background: var(--blau-dunkel); color: #FFFFFF; }
+.weiterlink { font-weight: 600; }
+
+.kachel details { margin: 0.2rem 0 0.6rem; }
+.kachel summary { cursor: pointer; font-weight: 700; color: var(--blau-knopf); padding: 0.4rem 0; }
+.zeitentabelle { width: 100%; border-collapse: collapse; font-size: 1rem; margin-top: 0.4rem; }
+.zeitentabelle th, .zeitentabelle td { text-align: left; padding: 0.3rem 0.4rem; border-bottom: 1px solid var(--linie); }
+.zeitentabelle th { font-weight: 600; white-space: nowrap; }
+
+/* Terminliste */
+.terminliste { list-style: none; margin: 1rem 0; padding: 0; }
+.terminliste li {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.1rem;
+  background: #FFFFFF;
+  border: 1px solid var(--linie);
+  border-left: 5px solid var(--blau-logo);
+  border-radius: var(--radius);
+  padding: 0.6rem 1rem;
+  margin-bottom: 0.6rem;
+}
+.terminliste li.ferientermin { border-left-color: var(--gelb-logo); background: var(--gelb-hell); }
+.termin_datum { font-weight: 800; color: var(--blau-dunkel); }
+.termin_titel { color: var(--text); }
+.termin_hinweis { color: var(--text-grau); font-size: 1rem; }
+
+/* Profil */
+.profilraster { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+.profilblock {
+  background: #FFFFFF;
+  border: 1px solid var(--linie);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+}
+.profilblock_gruen { background: var(--gruen-hell); border-color: var(--gruen-rand); }
+.profilblock_gruen h3 { color: var(--gruen-text); }
+.profilblock_logo { height: 72px; width: auto; max-width: 100%; margin: 0 0 0.7rem; object-fit: contain; object-position: left center; }
+.profilspalte { display: flex; flex-direction: column; gap: 1rem; }
+.berichte_alle { margin-top: 1rem; }
+.profilfoto { border-radius: var(--radius); margin-top: 0.8rem; width: 100%; }
+
+/* Berichte */
+.berichtraster { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+.bericht { background: #FFFFFF; border: 1px solid var(--linie); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; }
+.bericht_bild { aspect-ratio: 4 / 3; width: 100%; object-fit: contain; background: var(--blau-hell); }
+.bericht_text { padding: 0.9rem 1.1rem 1.1rem; display: flex; flex-direction: column; flex: 1; }
+.bericht_datum { color: var(--text-grau); font-size: 0.95rem; margin-bottom: 0.2rem; }
+.bericht h3 { font-size: 1.2rem; }
+.bericht_text .weiterlink { margin-top: auto; }
+
+/* Kontaktseite */
+.kontaktraster { display: grid; grid-template-columns: 1fr; gap: 1rem; margin-top: 1rem; }
+.kontaktblock {
+  background: #FFFFFF;
+  border: 1px solid var(--linie);
+  border-top: 5px solid var(--gelb-logo);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem 1.2rem;
+}
+.kontaktblock dl { margin: 0.6rem 0 0; }
+.kontaktblock dt { font-weight: 700; color: var(--blau-dunkel); margin-top: 0.6rem; }
+.kontaktblock dd { margin: 0; overflow-wrap: anywhere; }
+.telefonknopf { margin-top: 0.8rem; }
+.textfolgt {
+  display: inline-block;
+  background: var(--gelb-hell);
+  border: 1px dashed #B8A800;
+  color: var(--blau-dunkel);
+  padding: 0.1rem 0.5rem;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.anfahrt { background: var(--blau-hell); border-radius: var(--radius); padding: 1.1rem 1.2rem; margin-top: 1rem; }
+
+/* Fuß */
+.fuss { background: var(--blau-tiefe); color: #FFFFFF; padding: 1.8rem 0 1.2rem; margin-top: 2rem; border-top: 4px solid var(--gelb-logo); }
+.fuss a { color: #FFFFFF; }
+.fuss a:hover { color: var(--gelb-hell); }
+.fuss h2 { color: #FFFFFF; font-size: 1.2rem; }
+.fussraster { display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
+.fussliste { list-style: none; margin: 0; padding: 0; }
+.fussliste li { margin-bottom: 0.3rem; }
+.fussliste a { display: inline-block; padding: 0.25rem 0; }
+.fuss_klein { margin-top: 1.2rem; padding-top: 0.8rem; border-top: 1px solid #3A5384; font-size: 0.95rem; color: #D5DEEE; }
+
+/* Tablet */
+@media (min-width: 700px) {
+  h1 { font-size: 2.4rem; }
+  .kachelraster, .berichtraster, .profilraster, .kontaktraster { grid-template-columns: repeat(2, 1fr); }
+  .terminliste li { grid-template-columns: 15rem 1fr; gap: 1rem; align-items: baseline; }
+  .fussraster { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Desktop */
+@media (min-width: 1000px) {
+  h1 { font-size: 2.8rem; }
+  .kachelraster, .berichtraster { grid-template-columns: repeat(3, 1fr); }
+  .fussraster { grid-template-columns: 2fr 1fr 1fr; }
+  .logo_bild { width: 76px; }
+  .logo_text { font-size: 1.5rem; }
+  .kontaktraster { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Sehr kleine Handys */
+@media (max-width: 400px) {
+  body { font-size: 1.0625rem; }
+  h1 { font-size: 1.75rem; }
+  .logo_bild { width: 52px; }
+  .logo_text { font-size: 1.1rem; }
+  .menue a { padding: 0.5rem 0.5rem; font-size: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

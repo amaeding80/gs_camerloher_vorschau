@@ -1,0 +1,293 @@
+{
+ "quelle": "Terminseite der jetzigen Webseite, Schuljahr 2026/2027",
+ "termine": [
+  {
+   "von": "2026-11-16",
+   "bis": "2026-11-20",
+   "titel": "SchulfotografIn",
+   "anzeige": "16., 17., 19. und 20.11.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-11-17",
+   "bis": "2026-11-17",
+   "titel": "Elternsprechtag, 17 bis 19 Uhr",
+   "anzeige": "17.11.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-11-18",
+   "bis": "2026-11-18",
+   "titel": "Buß- und Bettag (unterrichtsfrei)",
+   "anzeige": "18.11.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-11-20",
+   "bis": "2026-11-20",
+   "titel": "Bundesweiter Vorlesetag",
+   "anzeige": "20.11.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-11-23",
+   "bis": "2026-11-23",
+   "titel": "Schulversammlung Start Wunschbaum",
+   "anzeige": "23.11.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-12-07",
+   "bis": "2026-12-07",
+   "titel": "Nikolaus",
+   "anzeige": "07.12.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-12-17",
+   "bis": "2026-12-17",
+   "titel": "Gottesdienst",
+   "anzeige": "17.12.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-12-21",
+   "bis": "2026-12-21",
+   "titel": "Projekttag Weihnachten",
+   "anzeige": "21.12.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-12-23",
+   "bis": "2026-12-23",
+   "titel": "Schulkreis, Schulschluss 11:20 Uhr",
+   "anzeige": "23.12.2026",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2026-12-24",
+   "bis": "2027-01-08",
+   "titel": "Weihnachtsferien",
+   "anzeige": "24.12.2026 bis 08.01.2027",
+   "ferien": true,
+   "kennung": "ferien"
+  },
+  {
+   "von": "2027-01-15",
+   "bis": "2027-01-15",
+   "titel": "Handballaktionstag",
+   "anzeige": "15.01.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-01-22",
+   "bis": "2027-01-22",
+   "titel": "Zwischeninformation 4. Klässler",
+   "anzeige": "22.01.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-01-28",
+   "bis": "2027-01-28",
+   "titel": "Tag der offenen Tür (17 bis 18:45 Uhr)",
+   "anzeige": "28.01.2027",
+   "ferien": false,
+   "kennung": "tagoffenetuer"
+  },
+  {
+   "von": "2027-01-28",
+   "bis": "2027-01-28",
+   "titel": "Informationsabend für die neuen Erstklasseltern (19 Uhr)",
+   "anzeige": "28.01.2027",
+   "ferien": false,
+   "kennung": "infoabend"
+  },
+  {
+   "von": "2027-02-05",
+   "bis": "2027-02-05",
+   "titel": "Fasching",
+   "anzeige": "05.02.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-02-08",
+   "bis": "2027-02-12",
+   "titel": "Winterferien",
+   "anzeige": "08.02. bis 12.02.2027",
+   "ferien": true,
+   "kennung": "ferien"
+  },
+  {
+   "von": "2027-02-19",
+   "bis": "2027-02-19",
+   "titel": "Ausgabe der LEG-Bögen",
+   "anzeige": "19.02.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-02-24",
+   "bis": "2027-02-25",
+   "titel": "Winterspiele in der Turnhalle",
+   "anzeige": "24. und 25.02.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-03-09",
+   "bis": "2027-03-09",
+   "titel": "Schuleinschreibung",
+   "anzeige": "09.03.2027",
+   "ferien": false,
+   "kennung": "einschreibung"
+  },
+  {
+   "von": "2027-03-15",
+   "bis": "2027-03-15",
+   "titel": "Digitaltraining 2. und 4. Klassen",
+   "anzeige": "15.03.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-03-15",
+   "bis": "2027-03-15",
+   "titel": "Elternabend Digitaltraining für alle Jahrgangsstufen",
+   "anzeige": "15.03.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-03-22",
+   "bis": "2027-04-02",
+   "titel": "Osterferien",
+   "anzeige": "22.03. bis 02.04.2027",
+   "ferien": true,
+   "kennung": "ferien"
+  },
+  {
+   "von": "2027-05-03",
+   "bis": "2027-05-03",
+   "titel": "Ausgabe Übertrittszeugnis der 4. Klassen",
+   "anzeige": "03.05.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-05-03",
+   "bis": "2027-05-03",
+   "titel": "Trachtentag",
+   "anzeige": "03.05.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-05-04",
+   "bis": "2027-05-05",
+   "titel": "Völkerballturnier Turnhalle",
+   "anzeige": "04. und 05.05.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-05-06",
+   "bis": "2027-05-06",
+   "titel": "Christi Himmelfahrt (unterrichtsfrei)",
+   "anzeige": "06.05.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-05-12",
+   "bis": "2027-05-12",
+   "titel": "Bücher-/Spieleflohmarkt",
+   "anzeige": "12.05.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-05-17",
+   "bis": "2027-05-28",
+   "titel": "Pfingstferien",
+   "anzeige": "17.05. bis 28.05.2027",
+   "ferien": true,
+   "kennung": "ferien"
+  },
+  {
+   "von": "2027-06-09",
+   "bis": "2027-06-09",
+   "titel": "Spendenlauf (Ausweichtermin 11.06.)",
+   "anzeige": "09.06.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-06-21",
+   "bis": "2027-06-21",
+   "titel": "Vorlesewettbewerb der 3. und 4. Klassen",
+   "anzeige": "21.06.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-06-29",
+   "bis": "2027-06-30",
+   "titel": "Projekttage",
+   "anzeige": "29. und 30.06.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-07-02",
+   "bis": "2027-07-02",
+   "titel": "Sommerfest (Ausweichtermin 09.07.)",
+   "anzeige": "02.07.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-07-05",
+   "bis": "2027-07-08",
+   "titel": "Bundesjugendspiele, jeweils von 08.00 bis 09.30 Uhr",
+   "anzeige": "05., 06., 07. und 08.07.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-07-29",
+   "bis": "2027-07-29",
+   "titel": "Verabschiedung 4. Klässler",
+   "anzeige": "29.07.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-07-30",
+   "bis": "2027-07-30",
+   "titel": "Letzter Schultag vor den Sommerferien",
+   "anzeige": "30.07.2027",
+   "ferien": false,
+   "kennung": ""
+  },
+  {
+   "von": "2027-08-02",
+   "bis": "2027-09-13",
+   "titel": "Sommerferien",
+   "anzeige": "02.08. bis 13.09.2027",
+   "ferien": true,
+   "kennung": "ferien"
+  }
+ ]
+}
