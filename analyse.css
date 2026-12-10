@@ -1,0 +1,214 @@
+/* Webseiten-Analyse: ergänzt style.css der Vorschau, ändert sie nicht */
+
+:root {
+  --gruen: #4F7A3E;
+  --gelb: #D9962B;
+}
+
+.analyse_einstieg {
+  background: var(--pfirsich);
+  border-radius: 28px;
+  padding: 1.5rem 1.25rem;
+  max-width: 52rem;
+}
+.analyse_einstieg h1 { font-size: 2rem; }
+.analyse_einstieg p { color: var(--text-grau); }
+.analyse_einstieg .kleinzeile { color: var(--text); }
+
+.hinweiskasten {
+  background: var(--honig-hell);
+  border-left: 5px solid var(--honig);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  color: var(--text);
+  max-width: 44rem;
+}
+.analyse_einstieg .hinweiskasten { color: var(--text); }
+
+/* Ampel */
+.punkt {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  flex: none;
+  margin-top: 0.35rem;
+}
+.punkt_rot { background: var(--ziegel); }
+.punkt_gelb { background: var(--gelb); }
+.punkt_gruen { background: var(--gruen); }
+
+.ampelerklaerung { list-style: none; margin: 0 0 1.2rem; padding: 0; max-width: 44rem; }
+.ampelerklaerung li { display: flex; gap: 0.7rem; align-items: flex-start; margin-bottom: 0.4rem; }
+.ampelerklaerung .punkt { margin-top: 0.4rem; }
+
+/* Filter */
+.filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
+.filterknopf, .umschaltknopf {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--weiss);
+  border: 2px solid var(--linie);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.filterknopf:hover, .umschaltknopf:hover { border-color: var(--text-grau); }
+.filterknopf[aria-pressed="true"], .umschaltknopf[aria-pressed="true"] {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--weiss);
+}
+.filterknopf:focus-visible, .umschaltknopf:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+/* Punkte zum Aufklappen */
+.befund {
+  background: var(--weiss);
+  border-radius: var(--radius);
+  margin-bottom: 0.7rem;
+  border: 1px solid var(--linie);
+}
+.befund summary {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  padding: 0.9rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  min-height: 48px;
+}
+.befund summary::-webkit-details-marker { display: none; }
+.befund summary::after {
+  content: "";
+  flex: none;
+  width: 10px;
+  height: 10px;
+  margin: 0.55rem 0 0 auto;
+  border-right: 2px solid var(--text-grau);
+  border-bottom: 2px solid var(--text-grau);
+  transform: rotate(45deg);
+}
+.befund[open] summary::after { transform: rotate(-135deg); }
+.befund_titel { display: block; font-weight: 700; min-width: 0; }
+.ampeltext {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-grau);
+}
+.befund_kurz { display: block; font-weight: 400; color: var(--text-grau); }
+.befund_inhalt { padding: 0 1rem 1rem 2.8rem; }
+.befund_inhalt p { max-width: 42rem; }
+.befund_bild { margin: 0 0 1rem; }
+.befund_bild img { border-radius: 12px; border: 1px solid var(--linie); max-width: 100%; }
+.befund_bild figcaption { font-size: 0.95rem; color: var(--text-grau); margin-top: 0.4rem; }
+.heisst { background: var(--creme); border-radius: 10px; padding: 0.7rem 0.9rem; }
+
+.quelle { font-size: 0.95rem; color: var(--text-grau); margin-top: 1rem; }
+
+/* Vergleich */
+.vergleichsraster { margin-bottom: 1.8rem; }
+.umschalter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.handyrahmen { max-width: 330px; }
+.handyrahmen img { width: 100%; border-radius: 22px; border: 3px solid var(--text); }
+.bildtext { font-size: 0.95rem; color: var(--text-grau); margin-top: 0.5rem; }
+
+.vergleichstabelle { width: 100%; border-collapse: collapse; margin-bottom: 0.5rem; }
+.vergleichstabelle th, .vergleichstabelle td { text-align: left; vertical-align: top; padding: 0.6rem 0.7rem; border-bottom: 1px solid var(--linie); }
+.vergleichstabelle thead th { background: var(--sand); }
+
+/* Ziele */
+.zielraster { display: grid; grid-template-columns: 1fr; gap: 0.9rem; margin-bottom: 1.2rem; }
+.ziel { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); padding: 0.9rem 1rem 1rem; margin: 0; min-width: 0; }
+.ziel legend { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-weight: 700; font-size: 1.15rem; padding: 0 0.3rem; }
+.ziel p { margin: 0 0 0.7rem; color: var(--text-grau); }
+.stufen { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.stufen label { display: block; }
+.stufen input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.stufen span {
+  display: block;
+  padding: 0.5rem 0.9rem;
+  min-height: 44px;
+  border: 2px solid var(--linie);
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--creme);
+}
+.stufen input:checked + span { background: var(--text); border-color: var(--text); color: var(--weiss); }
+.stufen input:checked[value="2"] + span { background: var(--ziegel); border-color: var(--ziegel); }
+.stufen input:focus-visible + span { outline: 3px solid var(--text); outline-offset: 3px; }
+
+.eigenesziel { display: block; font-weight: 700; margin-bottom: 0.3rem; }
+textarea, .terminfenster input[type="text"], .terminfenster input[type="email"] {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.6rem 0.7rem;
+  border: 2px solid var(--linie);
+  border-radius: 10px;
+  background: var(--weiss);
+  color: var(--text);
+}
+textarea { margin-bottom: 1.2rem; }
+
+.auswahlkasten { background: var(--weiss); border-radius: var(--radius); padding: 1rem 1.2rem 1.2rem; }
+.auswahlkasten h3 { margin-bottom: 0.4rem; }
+.fehler { color: var(--ziegel-dunkel); font-weight: 600; min-height: 1.2rem; margin: 0.3rem 0; }
+
+/* Termin */
+.terminkasten { background: var(--sand); border-radius: 28px; padding: 1.5rem 1.25rem; max-width: 52rem; }
+.kleinauswahl { font-size: 1rem; color: var(--text-grau); }
+.absender { font-weight: 700; margin: 0.8rem 0 0; }
+
+.terminfenster {
+  width: min(32rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  overflow-y: auto;
+  border: 0;
+  border-radius: 22px;
+  padding: 1.3rem 1.2rem;
+  background: var(--creme);
+  color: var(--text);
+}
+.terminfenster::backdrop { background: rgba(51, 48, 43, 0.45); }
+.terminfenster h2 { font-size: 1.5rem; }
+.slotliste { display: grid; gap: 0.4rem; margin-bottom: 0.6rem; }
+.slot { display: block; padding: 0.6rem 0.8rem; border: 2px solid var(--linie); border-radius: 12px; background: var(--weiss); cursor: pointer; min-height: 44px; }
+.slot input { margin-right: 0.5rem; }
+.feld { display: block; font-weight: 700; margin: 0.8rem 0 0.2rem; }
+.gewaehlt { font-weight: 700; }
+.fensterknoepfe { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.8rem; }
+.versteckt { position: absolute; left: -999px; width: 1px; height: 1px; opacity: 0; }
+
+@media (max-width: 400px) {
+  .analyse_einstieg, .terminkasten { padding: 1.1rem 1rem; border-radius: 22px; }
+  .analyse_einstieg h1 { font-size: 1.75rem; }
+  .befund_inhalt { padding-left: 1rem; }
+  .knopf { padding: 0.7rem 1rem; }
+}
+
+/* Handy: Tabelle als Karten untereinander */
+@media (max-width: 699px) {
+  .vergleichstabelle, .vergleichstabelle tbody, .vergleichstabelle tr, .vergleichstabelle th, .vergleichstabelle td { display: block; width: 100%; }
+  .vergleichstabelle thead { position: absolute; left: -999px; }
+  .vergleichstabelle tr { background: var(--weiss); border: 1px solid var(--linie); border-radius: 12px; margin-bottom: 0.7rem; padding: 0.4rem 0; }
+  .vergleichstabelle th, .vergleichstabelle td { border: 0; padding: 0.25rem 0.9rem; }
+  .vergleichstabelle td::before { content: attr(data-label) ": "; font-weight: 700; }
+}
+
+@media (min-width: 700px) {
+  .analyse_einstieg { padding: 2rem; }
+  .analyse_einstieg h1 { font-size: 2.4rem; }
+  .terminkasten { padding: 2rem; }
+  .zielraster { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1000px) {
+  .analyse_einstieg h1 { font-size: 2.8rem; }
+}

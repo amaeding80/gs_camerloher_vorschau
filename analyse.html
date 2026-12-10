@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Webseiten-Analyse – Grundschule Camerloherstraße Ismaning</title>
+  <meta name="description" content="Analyse der jetzigen Webseite der Grundschule Camerloherstraße Ismaning: was gut läuft, wo es Lücken gibt und was die Webseite vor allem leisten soll.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="analyse.css">
+</head>
+<body>
+<a class="sprunglink" href="#hauptteil">Zum Inhalt springen</a>
+
+<div class="entwurfhinweis">
+  <div class="inhalt">
+    <p>Erster Entwurf, keine fertige Version. Das gilt für den Webseiten-Entwurf und für diese Analyse.</p>
+  </div>
+</div>
+
+<header class="kopf">
+  <div class="inhalt kopf_zeile">
+    <a class="logo_link" href="analyse.html">
+      <img class="logo_bild" src="bilder/logo_sonne.png" width="140" height="145" alt="">
+      <span class="logo_text">Grundschule Ismaning<span>Webseiten-Analyse</span></span>
+    </a>
+    <nav class="menue" aria-label="Menü der Analyse">
+      <a href="#luecken">Lücken</a>
+      <a href="#entwurf">Entwurf</a>
+      <a href="#ziele">Ziele</a>
+      <a href="#termin">Termin</a>
+    </nav>
+  </div>
+</header>
+
+<main id="hauptteil">
+
+  <!-- Einleitung -->
+  <section class="willkommen">
+    <div class="inhalt">
+      <div class="analyse_einstieg">
+        <p class="kleinzeile">Stand 10. Dezember 2026</p>
+        <h1>Was die jetzige Webseite schon kann und wo es Lücken gibt</h1>
+        <p>Ich habe mir die Webseite der Grundschule Camerloherstraße angesehen. Ich habe nur gelesen und nichts verändert. Unten sehen Sie, was gut läuft und was auffällt. Dann können Sie sagen, was die Webseite vor allem leisten soll.</p>
+        <p class="hinweiskasten"><strong>Wichtig:</strong> Mein Webseiten-Entwurf ist ein erster Entwurf, keine fertige Version. Inhalte, Aufbau und Gestaltung legen wir gemeinsam mit Ihnen fest.</p>
+        <div class="knopfreihe">
+          <a class="knopf knopf_wichtig" href="#luecken">Zu den Lücken</a>
+          <button type="button" class="knopf knopf_umriss" data-termin>Gleich einen Termin buchen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lücken -->
+  <section id="luecken" class="abschnitt abschnitt_sand" aria-labelledby="titel_luecken">
+    <div class="inhalt">
+      <div class="abschnitt_kopf">
+        <h2 id="titel_luecken">Die Übersicht</h2>
+        <p>Jeder Punkt hat eine Ampel. Tippen Sie auf einen Punkt, dann sehen Sie die Einzelheiten und ein Beispiel.</p>
+      </div>
+      <ul class="ampelerklaerung">
+        <li><span class="punkt punkt_rot" aria-hidden="true"></span><span><strong>Zuerst angehen:</strong> Das betrifft viele Eltern oder die Sicherheit.</span></li>
+        <li><span class="punkt punkt_gelb" aria-hidden="true"></span><span><strong>Lohnt sich:</strong> Das macht die Seite besser, ist aber nicht dringend.</span></li>
+        <li><span class="punkt punkt_gruen" aria-hidden="true"></span><span><strong>Schon gut:</strong> Das ist in Ordnung und bleibt.</span></li>
+      </ul>
+      <div class="filter" role="group" aria-label="Punkte filtern">
+        <button type="button" class="filterknopf" data-filter="alle" aria-pressed="true">Alle <span id="zahl_alle"></span></button>
+        <button type="button" class="filterknopf" data-filter="rot" aria-pressed="false">Zuerst angehen <span id="zahl_rot"></span></button>
+        <button type="button" class="filterknopf" data-filter="gelb" aria-pressed="false">Lohnt sich <span id="zahl_gelb"></span></button>
+        <button type="button" class="filterknopf" data-filter="gruen" aria-pressed="false">Schon gut <span id="zahl_gruen"></span></button>
+      </div>
+      <div class="befundliste" id="befundliste">
+    <details class="befund" data-ampel="rot" id="handy">
+      <summary>
+        <span class="punkt punkt_rot" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Zuerst angehen</span>Auf dem Handy nicht angepasst<span class="befund_kurz">Die Seite ist fest etwa 1100 Pixel breit.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Webseite ist fest etwa 1100 Pixel breit (Pixel sind die Bildpunkte auf dem Bildschirm). Es fehlt die Angabe, die dem Handy sagt, wie breit es die Seite zeigen soll. Auch in den Design-Dateien gibt es keine Regeln für kleine Bildschirme. Das Handy zeigt deshalb die ganze Seite stark verkleinert.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-handy.jpg" width="700" height="945" alt="Die jetzige Startseite auf einem Handy: die ganze Seite ist stark verkleinert, die Schrift ist sehr klein" loading="lazy">
+          <figcaption>So zeigt ein Handy (390 Pixel breit) die jetzige Startseite.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Eltern müssen zoomen oder die Seite zur Seite schieben. Viele schauen aber mit dem Handy nach.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="rot" id="technik">
+      <summary>
+        <span class="punkt punkt_rot" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Zuerst angehen</span>Veraltete Technik im Hintergrund<span class="befund_kurz">Joomla 3.9.8 und PHP 7.4.33 bekommen keine Sicherheitsupdates mehr.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Webseite läuft mit Joomla, einem Programm zum Pflegen von Webseiten, ähnlich wie WordPress. Es ist Joomla 3, Version 3.9.8. Dafür gibt es seit dem 17.08.2023 keine Sicherheitsupdates mehr. Der Server meldet außerdem PHP 7.4.33. PHP ist die Programmiersprache, mit der Joomla läuft. Sie wird seit dem 28.11.2022 nicht mehr gepflegt.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Es gibt keinen Hinweis darauf, dass etwas passiert ist. Bekannte Sicherheitslücken werden aber nicht mehr geschlossen. Eine aktuelle Grundlage nimmt dieses Thema vom Tisch.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="rot" id="einschreibung">
+      <summary>
+        <span class="punkt punkt_rot" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Zuerst angehen</span>Angaben zur Schuleinschreibung sind veraltet<span class="befund_kurz">Genannt werden Termine im Januar und März 2026.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Seite „Schuleinschreibung“ trägt die Überschrift „Schuljahr 2026/2027“. Sie nennt aber den 29. Januar 2026 und den 10. März 2026. Die Seite „Termine“ nennt für die nächste Einschreibung den 09.03.2027 und für den Informationsabend den 28.01.2027.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-einschreibung.jpg" width="940" height="165" alt="Ausschnitt der Seite Schuleinschreibung mit den Terminen 29. Januar 2026 und 10. März 2026" loading="lazy">
+          <figcaption>Ausschnitt der Seite „Schuleinschreibung“.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Neue Eltern sehen Termine, die schon vorbei sind. Solche Fragen landen sonst am Telefon im Sekretariat.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="startseite">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Startseite: alter Hinweis und ein Tippfehler<span class="befund_kurz">Ein Bild zeigt den Elternabend vom 29.01.2026, die Überschrift schreibt „WELKOMMEN“.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Auf der Startseite steht ein Bild mit dem Text „Hier klicken für die Präsentation zum Einschulungselternabend am 29.01.2026“. Dieser Termin ist vorbei. Außerdem lautet die Überschrift „HERZLICH WELKOMMEN“.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-startseite-text.jpg" width="900" height="292" alt="Ausschnitt der Startseite mit der Überschrift HERZLICH WELKOMMEN und dem Bild zum Elternabend am 29.01.2026" loading="lazy">
+          <figcaption>Ausschnitt der jetzigen Startseite.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Der erste Eindruck ist wichtig. Ein kleiner Tippfehler und ein alter Termin fallen sofort auf. Beides ist schnell behoben.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="widerspruch">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Angaben, die sich widersprechen<span class="befund_kurz">Zwei Zahlen zum Ganztag, zwei Mailadressen.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Auf der Startseite (Bildwechsel oben) steht, dass 142 Kinder im Ganztag sind. Die Seite „Ganztag“ spricht von etwa 156 Schülerinnen und Schülern in sieben Ganztagsklassen. Im Impressum steht außerdem eine t-online-Adresse, auf der Kontaktseite steht sekretariat@gscamerloher-ismaning.de.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Vielleicht stammen die Zahlen aus verschiedenen Zeitpunkten. Wer liest, weiß aber nicht, was stimmt. Wenn jede Angabe nur an einer Stelle steht, kann das nicht passieren.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="versteckt">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Elterninfos liegen unter Buchstaben<span class="befund_kurz">Wer „Krankheit“ sucht, muss erst auf K klicken.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Im Bereich „Infos A bis Z“ liegen etwa 120 Seiten, sortiert nach dem Alphabet. Dort steht fast alles, was Eltern wissen wollen. Aber wer die Krankmeldung sucht, klickt erst auf K und dann auf „Krankheit“. Auf der Startseite gibt es keinen direkten Hinweis auf Krankmeldung, Zeiten oder Einschreibung.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-infos.jpg" width="1000" height="625" alt="Die Seite Infos A bis Z mit der Buchstabenleiste von 1 bis Z" loading="lazy">
+          <figcaption>Die Seite „Infos A bis Z“.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Die Antworten gibt es. Sie sind nur schwer zu finden. Eltern, die schnell etwas brauchen, rufen deshalb eher an.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="kontakt">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Kontaktseite ohne Zeiten und ohne Formular<span class="befund_kurz">Die Sprechzeiten des Sekretariats stehen an anderer Stelle.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Kontaktseite zeigt Adresse, Telefon, Fax und E-Mail. Öffnungszeiten stehen dort nicht, ein Kontaktformular gibt es nicht. Die Zeiten des Sekretariats stehen unter Infos A bis Z, Buchstabe S: Montag bis Donnerstag 7.30 bis 12.00 und 13.00 bis 15.30 Uhr, Freitag 7.30 bis 13.00 Uhr.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-kontakt.jpg" width="750" height="270" alt="Die jetzige Kontaktseite mit Adresse, Telefon, Fax und E-Mail, ohne Öffnungszeiten" loading="lazy">
+          <figcaption>Die jetzige Kontaktseite.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Wer anrufen will, muss die Zeiten erst suchen. Zeiten und ein Formular auf der Kontaktseite helfen den Eltern und entlasten das Telefon.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="links">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Einige Links führen ins Leere<span class="befund_kurz">Sechs Links sind „nicht gefunden“.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Zwei Links zu Schulwegplänen auf der Seite der Gemeinde Ismaning (Schulwegplan 2022 und 2023) führen zu „nicht gefunden“. Vier alte Links im Schulleben-Archiv 2011 bis 2014 tun das ebenfalls.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Bei einer Seite mit 450 Unterseiten ist das normal. Es fällt Eltern aber auf, wenn gerade der Schulwegplan fehlt.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="design">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Altes Design aus einer Restaurant-Vorlage<span class="befund_kurz">Das Grundgerüst ist von 2012.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Eingebaut ist das Design „jp_bistro“ vom Anbieter JoomlaPlates, Stand September 2012. Anbieter führen es als Vorlage für Restaurants und Cafés. Das Grundgerüst ist also rund 14 Jahre alt und wurde nicht für eine Schule gemacht.</p>
+        <figure class="befund_bild">
+          <img src="analyse-bilder/alt-kopf.jpg" width="1000" height="226" alt="Der Kopf der jetzigen Webseite mit gelbem Hintergrund, blauem Menü und Logos" loading="lazy">
+          <figcaption>Der Kopf der jetzigen Webseite.</figcaption>
+        </figure>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Das Design wirkt nicht mehr zeitgemäß und lässt sich schlecht an Handys anpassen. Die Schule hat viel Schönes zu zeigen. Das kommt in einem passenden Rahmen besser zur Geltung.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="lesbar">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Lesbarkeit und Vorlesen<span class="befund_kurz">Kleine Schrift, alte Bauweise mit Tabellen.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Grundschrift ist mit 13 Pixeln eher klein. Die Seite ist mit Tabellen aufgebaut, einer alten Bauweise. Das macht es Vorleseprogrammen schwerer. Pro Seite gibt es mehrere große Überschriften, eine davon ist das Logo. Vorleseprogramme nutzen Überschriften zum Springen. Eine genaue Prüfung nach den gesetzlichen Vorgaben wurde nicht gemacht.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Für Eltern mit Sehschwäche oder mit Vorleseprogramm ist die Seite nur eingeschränkt gut nutzbar.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gelb" id="sitemap">
+      <summary>
+        <span class="punkt punkt_gelb" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Lohnt sich</span>Keine Sitemap für Google<span class="befund_kurz">Eine Liste aller Seiten fehlt.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Unter /sitemap.xml liefert die Seite „nicht gefunden“. Eine Sitemap ist eine Liste aller Seiten für Google. Ohne sie findet Google Unterseiten nur über die Verlinkung.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Bei 450 Seiten hilft die Liste, dass Neues schneller auftaucht. Für die Eltern ist das kein Problem im Alltag.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="berichte">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Die Berichte werden laufend gepflegt<span class="befund_kurz">Zuletzt ergänzt am 09.12.2026.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Rubrik „Schulleben aktuell“ wurde zuletzt am 09.12.2026 ergänzt (Beitrag „Waldweihnacht im Taxet“). Dazu gibt es Berichte und Archivseiten bis zurück ins Schuljahr 2013/2014.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Das ist eine gute Basis. Das Schulleben ist lebendig und gut dokumentiert.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="termine">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Die Terminseite ist aktuell<span class="befund_kurz">Sie zeigt das Schuljahr 2026/2027.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Seite „Termine“ zeigt das Schuljahr 2026/2027, auch die Ferien mit Datum.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Die Termine sind an einer Stelle richtig. Daran kann alles andere anknüpfen.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="sicher">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Sichere Verbindung und schnelle Antwort<span class="befund_kurz">https mit Schloss-Symbol, Antwort in etwa 0,7 Sekunden.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Seite ist über https erreichbar (Schloss-Symbol). Das Zertifikat gilt bis 19.04.2027. Die Startseite antwortet in etwa 0,7 Sekunden, die anderen Seiten im Mittel in etwa 0,8 Sekunden.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Die Verbindung ist verschlüsselt und die Seite lädt zügig. Das ist in Ordnung.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="krank">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Die Krankmeldung ist gut erklärt<span class="befund_kurz">Bis spätestens 8.00 Uhr, per edoop, auch für mehrere Tage.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Unter Infos A bis Z, Buchstabe K, steht klar: Krankmelden bis spätestens 8.00 Uhr, per edoop-App, auch für mehrere Tage. Die Gesundmeldung nach einer Krankheit gibt es mit Formular zum Herunterladen. edoop ist das Eltern-Programm der Schule. Die Krankmeldung selbst läuft dort.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Der Inhalt stimmt schon. Es geht nur darum, ihn schneller auffindbar zu machen.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="antworten">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Fast alle Elternfragen sind beantwortet<span class="befund_kurz">Zeiten, Ferien, Ganztag, Kontakt und mehr stehen auf der Seite.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Unterrichtszeiten, Zeiten des Sekretariats, Ferien, Ganztag mit Anmeldung über das KITA-PORTAL der Gemeinde, Ferienbetreuung und Kontakt stehen auf der Seite. Bei der Mittagsbetreuung gibt es nur einen Satz mit einer Telefonnummer.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Die Schule muss kaum neue Texte schreiben. Es geht vor allem um Ordnung und Aktualität.</p>
+      </div>
+    </details>
+    <details class="befund" data-ampel="gruen" id="sprache">
+      <summary>
+        <span class="punkt punkt_gruen" aria-hidden="true"></span>
+        <span class="befund_titel"><span class="ampeltext">Schon gut</span>Sprache und Bildbeschreibungen sind gesetzt<span class="befund_kurz">Bei 1606 von 1648 Bildern gibt es eine Beschreibung.</span></span>
+      </summary>
+      <div class="befund_inhalt">
+        <p>Die Sprache ist richtig als Deutsch angegeben. Das hilft Vorleseprogrammen. Bei 1606 von 1648 Bildern gibt es eine Bildbeschreibung, 42 sind leer.</p>
+        <p class="heisst"><strong>Was heißt das für Sie?</strong> Das ist ein guter Anfang für eine Webseite, die für alle lesbar sein soll.</p>
+      </div>
+    </details>
+      </div>
+      <p class="quelle">Quelle: die öffentlich sichtbare Webseite www.gscamerloher-ismaning.de und ihr Quelltext, gelesen am 10. Dezember 2026. Es wurde nichts verändert und niemand angeschrieben.</p>
+    </div>
+  </section>
+
+  <!-- Entwurf -->
+  <section id="entwurf" class="abschnitt" aria-labelledby="titel_entwurf">
+    <div class="inhalt">
+      <div class="abschnitt_kopf">
+        <h2 id="titel_entwurf">Jetzige Webseite und Entwurf im Vergleich</h2>
+        <p class="hinweiskasten"><strong>Erster Entwurf, keine fertige Version.</strong> Inhalte, Aufbau und Gestaltung legen wir gemeinsam mit Ihnen fest. Der Entwurf zeigt nur eine Richtung. Fotos, Texte und Platzhalter sind noch nicht abgestimmt.</p>
+      </div>
+
+      <div class="vergleichsraster">
+        <div class="umschalter" role="group" aria-label="Ansicht wählen">
+          <button type="button" class="umschaltknopf" data-ansicht="alt" aria-pressed="true">Jetzige Webseite</button>
+          <button type="button" class="umschaltknopf" data-ansicht="neu" aria-pressed="false">Entwurf</button>
+        </div>
+        <div class="handyrahmen" id="ansicht_alt">
+          <img src="analyse-bilder/alt-handy.jpg" width="700" height="945" alt="Die jetzige Startseite auf dem Handy, stark verkleinert" loading="lazy">
+          <p class="bildtext">Jetzige Startseite auf einem Handy (390 Pixel breit)</p>
+        </div>
+        <div class="handyrahmen" id="ansicht_neu" hidden>
+          <img src="analyse-bilder/entwurf-handy.jpg" width="585" height="1266" alt="Der Entwurf auf dem Handy: Foto der Klasse, Überschrift und zwei Knöpfe" loading="lazy">
+          <p class="bildtext">Entwurf auf einem Handy (390 Pixel breit)</p>
+        </div>
+      </div>
+
+      <h3>Wo finden Eltern was?</h3>
+      <table class="vergleichstabelle">
+        <thead>
+          <tr><th scope="col">Eltern fragen nach</th><th scope="col">Jetzige Webseite</th><th scope="col">Entwurf</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Kind krankmelden</th><td data-label="Jetzt">Infos A bis Z, dann K, dann „Krankheit“</td><td data-label="Entwurf">Knopf auf der Startseite und ein eigener Abschnitt</td></tr>
+          <tr><th scope="row">Unterrichtszeiten</th><td data-label="Jetzt">Infos A bis Z, dann Z</td><td data-label="Entwurf">Abschnitt im „Elternlotsen“</td></tr>
+          <tr><th scope="row">Sekretariat erreichen</th><td data-label="Jetzt">Infos A bis Z, dann S. Auf der Kontaktseite stehen keine Zeiten</td><td data-label="Entwurf">Knopf „Sekretariat anrufen“ und Abschnitt mit Zeiten</td></tr>
+          <tr><th scope="row">Schuleinschreibung</th><td data-label="Jetzt">Infos A bis Z, dann S, mit Terminen vom letzten Jahr</td><td data-label="Entwurf">Abschnitt, die Termine kommen aus der Terminliste</td></tr>
+          <tr><th scope="row">Nächste Termine</th><td data-label="Jetzt">Seite „Termine“</td><td data-label="Entwurf">Auf der Startseite und im Elternlotsen</td></tr>
+        </tbody>
+      </table>
+      <p class="quelle">Beim Entwurf sind einige Knöpfe noch Platzhalter, zum Beispiel „Kind krankmelden“.</p>
+      <p class="knopfreihe">
+        <a class="knopf knopf_wichtig" href="index.html">Entwurf ansehen</a>
+        <a class="knopf knopf_umriss" href="elternlotse.html">Elternlotse ansehen</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Ziele -->
+  <section id="ziele" class="abschnitt abschnitt_pfirsich" aria-labelledby="titel_ziele">
+    <div class="inhalt">
+      <div class="abschnitt_kopf">
+        <h2 id="titel_ziele">Was soll die Webseite vor allem leisten?</h2>
+        <p>Das entscheiden Sie. Wählen Sie bei jedem Ziel, wie wichtig es ist. Höchstens drei Ziele können „am wichtigsten“ sein. Ihre Auswahl schicke ich bei der Terminanfrage mit.</p>
+      </div>
+      <div class="zielraster" id="zielraster">
+      <fieldset class="ziel" data-ziel="Krankmeldung schneller finden">
+        <legend>Krankmeldung schneller finden</legend>
+        <p>Eltern kommen mit einem Klick zur Krankmeldung. Die Meldung selbst läuft weiter über edoop.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_krank" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_krank" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_krank" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Weniger Anrufe im Sekretariat">
+        <legend>Weniger Anrufe im Sekretariat</legend>
+        <p>Antworten auf häufige Fragen stehen direkt auf der Webseite.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_anrufe" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_anrufe" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_anrufe" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Elterninfos schneller finden">
+        <legend>Elterninfos schneller finden</legend>
+        <p>Zeiten, Ferien, Ganztag und Formulare an einem Ort statt unter Buchstaben.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_elterninfos" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_elterninfos" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_elterninfos" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Termine online vereinbaren">
+        <legend>Termine online vereinbaren</legend>
+        <p>Zum Beispiel für Elterngespräche. Was möglich und sinnvoll ist, klären wir gemeinsam.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_termine" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_termine" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_termine" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Gut lesbar auf dem Handy">
+        <legend>Gut lesbar auf dem Handy</legend>
+        <p>Die Seite passt sich an Handy, Tablet und Computer an.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_handy" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_handy" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_handy" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Neue Eltern gut informieren">
+        <legend>Neue Eltern gut informieren</legend>
+        <p>Schuleinschreibung, Informationsabend und Ganztag auf einen Blick.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_neueeltern" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_neueeltern" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_neueeltern" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Immer aktuelle Angaben">
+        <legend>Immer aktuelle Angaben</legend>
+        <p>Termine und Zahlen stehen nur an einer Stelle, damit nichts widersprüchlich ist.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_aktuell" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_aktuell" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_aktuell" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Das Schulleben schön zeigen">
+        <legend>Das Schulleben schön zeigen</legend>
+        <p>Berichte und Fotos, die gern angesehen werden.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_schulleben" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_schulleben" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_schulleben" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Einfach selbst pflegen">
+        <legend>Einfach selbst pflegen</legend>
+        <p>Berichte und Termine ohne Technikwissen eintragen. Was möglich ist, klären wir gemeinsam.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_pflege" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_pflege" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_pflege" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Aktuelle, sichere Technik">
+        <legend>Aktuelle, sichere Technik</legend>
+        <p>Eine Grundlage, die weiter Updates bekommt.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_technik" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_technik" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_technik" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="ziel" data-ziel="Gut lesbar für alle">
+        <legend>Gut lesbar für alle</legend>
+        <p>Große Schrift, klare Überschriften, gut für Vorleseprogramme.</p>
+        <div class="stufen">
+          <label><input type="radio" name="ziel_lesbar" value="0" checked><span>Egal</span></label>
+          <label><input type="radio" name="ziel_lesbar" value="1"><span>Wichtig</span></label>
+          <label><input type="radio" name="ziel_lesbar" value="2"><span>Am wichtigsten</span></label>
+        </div>
+      </fieldset>
+      </div>
+      <label class="eigenesziel" for="eigenes">Etwas anderes, das Ihnen wichtig ist (freiwillig)</label>
+      <textarea id="eigenes" rows="3" maxlength="300"></textarea>
+
+      <div class="auswahlkasten" aria-live="polite">
+        <h3>Ihre Auswahl</h3>
+        <p id="auswahltext">Noch nichts gewählt.</p>
+        <p class="fehler" id="zielfehler"></p>
+        <button type="button" class="knopf knopf_umriss" id="zuruecksetzen">Auswahl löschen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Termin und Kontakt -->
+  <section id="termin" class="abschnitt" aria-labelledby="titel_termin">
+    <div class="inhalt">
+      <div class="terminkasten">
+        <h2 id="titel_termin">Sprechen wir darüber</h2>
+        <p>Ich zeige Ihnen gern den Entwurf und höre zu, was Ihnen wichtig ist. Wir sprechen 30 Minuten per Video. Ihre Auswahl von oben ist dabei.</p>
+        <p class="kleinauswahl" id="terminauswahl">Sie haben noch keine Ziele gewählt. Sie können trotzdem einen Termin buchen.</p>
+        <div class="knopfreihe">
+          <button type="button" class="knopf knopf_wichtig" data-termin>Termin buchen</button>
+          <button type="button" class="knopf knopf_umriss" id="whatsapp">Per WhatsApp schreiben</button>
+        </div>
+        <p class="quelle">Lieber erst selbst weiterlesen? Dann gehen Sie noch einmal zu den <a href="#luecken">Lücken</a> oder zum <a href="#entwurf">Entwurf</a>.</p>
+        <p class="absender">Alexander Mäding</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="fuss">
+  <div class="inhalt">
+    <p>Alexander Mäding</p>
+    <p class="fuss_klein">Dient als Vorschau – kein Tracking. Erster Entwurf, keine fertige Version.</p>
+  </div>
+</footer>
+
+<!-- Termin-Fenster -->
+<dialog class="terminfenster" id="terminfenster" aria-labelledby="terminueberschrift">
+  <h2 id="terminueberschrift">Wann passt es Ihnen?</h2>
+  <div id="schritt1">
+    <p class="kleinauswahl">30 Minuten, per Video</p>
+    <div id="slots"><p>Freie Termine werden geladen …</p></div>
+    <p class="fehler" id="fehler1"></p>
+    <div class="fensterknoepfe">
+      <button type="button" class="knopf knopf_umriss" data-schliessen>Schließen</button>
+      <button type="button" class="knopf knopf_wichtig" id="weiter1">Weiter</button>
+    </div>
+  </div>
+  <div id="schritt2" hidden>
+    <p id="gewaehlt" class="gewaehlt"></p>
+    <label class="feld" for="name">Ihr Name</label>
+    <input type="text" id="name" autocomplete="name">
+    <label class="feld" for="mail">Ihre E-Mail</label>
+    <input type="email" id="mail" autocomplete="email">
+    <input type="text" id="falle" class="versteckt" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="kleinauswahl" id="fensterauswahl"></p>
+    <p class="fehler" id="fehler2"></p>
+    <div class="fensterknoepfe">
+      <button type="button" class="knopf knopf_umriss" id="zurueck2">Zurück</button>
+      <button type="button" class="knopf knopf_wichtig" id="buchen">Termin buchen</button>
+    </div>
+  </div>
+  <div id="schritt3" hidden>
+    <p class="gewaehlt">Danke, Ihre Anfrage ist angekommen.</p>
+    <p id="dankestext"></p>
+    <div class="fensterknoepfe">
+      <button type="button" class="knopf knopf_wichtig" data-schliessen>Schließen</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="analyse.js"></script>
+</body>
+</html>
