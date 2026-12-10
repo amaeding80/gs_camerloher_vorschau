@@ -503,3 +503,40 @@ p { margin: 0 0 1rem; }
   .willkommen_text h1 { font-size: 2.1rem; }
   .willkommen_text p { font-size: 1.1rem; }
 }
+
+/* Handy im Hochformat: Fuß kompakter, Links in zwei Spalten */
+@media (max-width: 699px) and (orientation: portrait) {
+  .fuss { padding: 1.3rem 0 0.9rem; line-height: 1.45; }
+  .fuss h2 { font-size: 1.1rem; margin-bottom: 0.3rem; }
+  .fuss p { margin-bottom: 0.5rem; }
+  .fussraster { gap: 0.9rem; }
+  .fussliste { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; }
+  .fussliste li { margin-bottom: 0; }
+  .fussliste a { padding: 0.45rem 0; }
+  .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; font-size: 0.9rem; }
+}
+
+/* Schmale Handys im Querformat: untereinander wie bisher, nur die Links in zwei Spalten */
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 639px) {
+  .fuss { padding: 1.3rem 0 0.9rem; }
+  .fussliste { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; }
+  .fussliste li { margin-bottom: 0; }
+  .fussliste a { padding: 0.45rem 0; }
+  .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; }
+}
+
+/* Handy im Querformat ab 640 px: Kontakt und Seiten nebeneinander, Jetzige Webseite darunter links */
+@media (orientation: landscape) and (max-height: 500px) and (min-width: 640px) {
+  .fuss { padding: 1.3rem 0 0.9rem; }
+  .fussraster {
+    grid-template-columns: 1.6fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 1rem 1.5rem;
+  }
+  .fussraster > div:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .fussraster > div:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+  .fussraster > div:nth-child(3) { grid-column: 1; grid-row: 2; align-self: end; }
+  .fussliste li { margin-bottom: 0; }
+  .fussliste a { padding: 0.35rem 0; }
+  .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; }
+}
