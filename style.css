@@ -111,7 +111,7 @@ p { margin: 0 0 1rem; }
   text-decoration: none;
   color: var(--text);
 }
-.logo_bild { width: 52px; height: 52px; flex: none; border-radius: 50%; box-shadow: 0 2px 6px rgba(40, 60, 120, 0.18); }
+.logo_bild { width: 68px; height: auto; flex: none; }
 .logo_text { font-family: "Nunito", "Segoe UI", Arial, sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
 .logo_text span { display: block; margin-top: 0.15rem; font-family: "Sourcesans", sans-serif; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-grau); }
 
@@ -275,7 +275,7 @@ p { margin: 0 0 1rem; }
 @media (min-width: 1000px) {
   .willkommen_flaeche { grid-template-columns: 1fr 1.1fr; gap: 2.5rem; padding: 2.4rem; }
   .willkommen_text h1 { font-size: 3rem; }
-  .logo_bild { width: 58px; height: 58px; }
+  .logo_bild { width: 76px; height: auto; }
   .logo_text { font-size: 1.4rem; }
   .fussraster { grid-template-columns: 2fr 1fr 1fr; }
   .abschnitt { padding: 3rem 0; }
@@ -285,7 +285,7 @@ p { margin: 0 0 1rem; }
 @media (max-width: 400px) {
   .inhalt { padding: 0 1rem; }
   .willkommen_flaeche { padding: 1rem; border-radius: 22px; }
-  .logo_bild { width: 44px; height: 44px; }
+  .logo_bild { width: 58px; height: auto; }
   .logo_text { font-size: 1.1rem; }
   .menue a { padding: 0.5rem 0.55rem; font-size: 1rem; }
 }
