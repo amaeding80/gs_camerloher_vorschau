@@ -1,7 +1,7 @@
-// Termine aus termine.json: vergangene Termine werden ausgeblendet
+// Termine aus termine.json, vergangene Termine ausblenden
 
 (function () {
-  var anzahl = 6; // so viele nächste Termine werden gezeigt
+  var anzahl = 6; // Anzahl der naechsten Termine
 
   function heute() {
     var d = new Date();
@@ -44,7 +44,7 @@
       });
     }
 
-    // Einzelne Angaben in den Kacheln (z. B. nächste Ferien)
+    // Einzelne Angaben in den Kacheln
     var felder = document.querySelectorAll("[data-termin]");
     Array.prototype.forEach.call(felder, function (feld) {
       var kennung = feld.getAttribute("data-termin");

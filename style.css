@@ -14,7 +14,7 @@
   font-display: swap;
 }
 
-/* Farben: Creme, Sand, Pfirsich; Ziegelrot nur für Wichtiges */
+/* Farben */
 :root {
   --creme: #FAF6EE;
   --sand: #F3EBDD;
@@ -83,7 +83,7 @@ p { margin: 0 0 1rem; }
 }
 .sprunglink:focus { left: 0; }
 
-/* Hinweis, dass es nur ein Entwurf ist */
+/* Entwurfshinweis */
 .entwurfhinweis {
   background: var(--sand);
   color: var(--text-grau);
@@ -126,7 +126,7 @@ p { margin: 0 0 1rem; }
 .menue a:hover { background: var(--sand); }
 .menue a[aria-current="page"] { background: var(--sand); color: var(--text); }
 
-/* Kopfbereich mit Foto */
+/* Kopfbereich */
 .willkommen { padding: 0.6rem 0 1.5rem; }
 .willkommen_flaeche {
   display: grid;
@@ -176,14 +176,14 @@ p { margin: 0 0 1rem; }
 .zeitentabelle th, .zeitentabelle td { text-align: left; padding: 0.35rem 0.4rem; border-bottom: 1px solid var(--sand); }
 .zeitentabelle th { font-weight: 700; }
 
-/* Berichte mit großen Fotos */
+/* Berichte */
 .berichtraster { display: grid; grid-template-columns: 1fr; gap: 1.8rem; }
 .bericht_bild { width: 100%; border-radius: var(--radius);  }
 .bericht_datum { font-size: 0.95rem; color: var(--text-grau); margin: 0.8rem 0 0.2rem; }
 .bericht h3 { font-size: 1.4rem; }
 .bericht_gross h3 { font-size: 1.7rem; }
 
-/* Termine, schlank */
+/* Termine */
 .terminliste { list-style: none; margin: 0 0 1rem; padding: 0; max-width: 46rem; }
 .terminliste li {
   display: grid;
@@ -294,7 +294,7 @@ p { margin: 0 0 1rem; }
 
 .kontaktabschnitt { padding: 0 0 2rem; }
 
-/* Aushang auf der Startseite: zweispaltige Liste wie am Schwarzen Brett */
+/* Aushang */
 .aushang { border-top: 2px solid var(--text); }
 
 .krankhinweis { border-bottom: 1px solid var(--linie); padding: 1.1rem 0 1rem; }
@@ -350,13 +350,13 @@ p { margin: 0 0 1rem; }
 }
 .zum_elternlotsen { margin-top: 1.6rem; }
 
-/* Ziegelrot nur für Wichtiges */
+/* Wichtige Knoepfe */
 .knopf_wichtig { background: var(--ziegel); border-color: var(--ziegel); color: var(--weiss); }
 .knopf_wichtig:hover { background: var(--ziegel-dunkel); border-color: var(--ziegel-dunkel); color: var(--weiss); }
 .knopf_umriss { background: transparent; color: var(--ziegel-dunkel); border-color: var(--ziegel); }
 .knopf_umriss:hover { background: var(--weiss); color: var(--ziegel-dunkel); border-color: var(--ziegel-dunkel); }
 
-/* Hinweis-Fenster für Seiten, die es in der Vorschau noch nicht gibt */
+/* Vorschaufenster */
 .vorschaulink {
   background: none;
   border: 0;
@@ -409,13 +409,12 @@ p { margin: 0 0 1rem; }
   .aushang_spalten { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
 }
 
-/* Handy im Hochformat: Foto als Streifen, Fragen und Berichte zum Wischen */
+/* Handy Hochformat */
 @media (max-width: 699px) and (orientation: portrait) {
   .menue { flex-wrap: nowrap; justify-content: space-between; width: 100%; gap: 0; }
   .menue a { padding: 0.5rem 0.4rem; font-size: 0.9rem; }
 
-  /* Kopfbereich: Foto im Rahmen oben, Text direkt darunter,
-     die zwei Knoepfe bleiben unten am Bildschirm stehen */
+  /* Foto oben, Knoepfe unten fest */
   .willkommen { padding-bottom: 1rem; }
   .willkommen_flaeche { padding: 0.5rem; gap: 0.7rem; border-radius: 20px; }
   .willkommen_bild { order: -1; }
@@ -456,7 +455,7 @@ p { margin: 0 0 1rem; }
   .aushang_seite:nth-child(3) { display: none; }
   .aushang_eintrag { padding-right: 0; }
 
-  /* Berichte als Karten zum Wischen */
+  /* Berichte wischen */
   .berichtraster {
     display: flex;
     gap: 1rem;
@@ -480,12 +479,12 @@ p { margin: 0 0 1rem; }
     text-decoration: none;
   }
 
-  /* Unsere Schule: Foto zuerst, flacher */
+  /* Foto zuerst */
   .umweltblock figure { order: -1; }
   .umweltblock_foto { aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0%; }
 }
 
-/* Handy im Querformat: Foto neben dem Text, Listen und Karten in Spalten */
+/* Handy Querformat */
 @media (orientation: landscape) and (max-height: 500px) {
   .kopf_zeile { padding-top: 0.5rem; padding-bottom: 0.4rem; }
   .menue a { padding: 0.4rem 0.55rem; min-height: 40px; }
@@ -504,19 +503,19 @@ p { margin: 0 0 1rem; }
   .kontaktraster { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Ganz kleine Handys im Hochformat */
+/* Kleine Handys Hochformat */
 @media (max-width: 380px) and (orientation: portrait) {
   .knopfreihe .knopf { font-size: 0.82rem; padding: 0.55rem 0.2rem; }
 }
 
-/* Tablet im Hochformat: Text und Foto im Kopfbereich nebeneinander */
+/* Tablet Hochformat */
 @media (min-width: 700px) and (max-width: 999px) and (orientation: portrait) {
   .willkommen_flaeche { grid-template-columns: 1fr 1fr; gap: 1.6rem; align-items: center; }
   .willkommen_text h1 { font-size: 2.1rem; }
   .willkommen_text p { font-size: 1.1rem; }
 }
 
-/* Handy im Hochformat: Fuß kompakter, Links in zwei Spalten */
+/* Fuss Handy */
 @media (max-width: 699px) and (orientation: portrait) {
   .fuss { padding: 1.3rem 0 0.9rem; line-height: 1.45; }
   .fuss h2 { font-size: 1.1rem; margin-bottom: 0.3rem; }
@@ -528,7 +527,7 @@ p { margin: 0 0 1rem; }
   .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; font-size: 0.9rem; }
 }
 
-/* Schmale Handys im Querformat: untereinander wie bisher, nur die Links in zwei Spalten */
+/* Fuss schmale Querlage */
 @media (orientation: landscape) and (max-height: 500px) and (max-width: 639px) {
   .fuss { padding: 1.3rem 0 0.9rem; }
   .fussliste { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; }
@@ -537,7 +536,7 @@ p { margin: 0 0 1rem; }
   .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; }
 }
 
-/* Handy im Querformat ab 640 px: Kontakt und Seiten nebeneinander, Jetzige Webseite darunter links */
+/* Fuss breite Querlage */
 @media (orientation: landscape) and (max-height: 500px) and (min-width: 640px) {
   .fuss { padding: 1.3rem 0 0.9rem; }
   .fussraster {
@@ -553,12 +552,12 @@ p { margin: 0 0 1rem; }
   .fuss_klein { margin-top: 0.8rem; padding-top: 0.6rem; }
 }
 
-/* Ganz schmale Handys: Menue passt in eine Zeile */
+/* Menue schmal */
 @media (max-width: 360px) {
   .menue a { padding: 0.45rem 0.25rem; font-size: 0.82rem; }
 }
 
-/* Barriere-Knopf unten rechts mit Menue fuer Schriftgroesse, Kontrast und Zeilenabstand */
+/* Barriere-Knopf */
 .barriere {
   position: fixed;
   right: 1rem;
@@ -636,7 +635,7 @@ p { margin: 0 0 1rem; }
 }
 .barriere_zuruecksetzen { background: none; border-color: transparent; text-decoration: underline; text-align: center; margin-top: 0.6rem; }
 
-/* Groessere Schrift ueber die Grundschrift, alles in rem waechst mit */
+/* Groessere Schrift */
 html.schrift_gross { font-size: 125%; }
 html.schrift_sehr_gross { font-size: 150%; }
 
@@ -644,7 +643,7 @@ html.zeilen_gross body, html.zeilen_gross p, html.zeilen_gross li, html.zeilen_g
   line-height: 2;
 }
 
-/* Hoher Kontrast: Schwarz auf Weiss, Links unterstrichen, Knoepfe mit Rand */
+/* Hoher Kontrast */
 html.hoher_kontrast {
   --creme: #FFFFFF;
   --sand: #FFFFFF;
@@ -674,7 +673,7 @@ html.hoher_kontrast .willkommen .knopfreihe { border: 2px solid #000000; }
 html.hoher_kontrast .punkt { border: 2px solid #000000; }
 html.hoher_kontrast .barriere_knopf { background: #000000; color: #FFFFFF; border-color: #FFFFFF; box-shadow: 0 0 0 2px #000000; }
 
-/* Bei grosser Schrift darf das Menue umbrechen, lange Woerter werden getrennt */
+/* Grosse Schrift am Handy */
 @media (max-width: 699px) and (orientation: portrait) {
   html.schrift_gross .menue,
   html.schrift_sehr_gross .menue {
