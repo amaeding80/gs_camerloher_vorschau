@@ -1,5 +1,3 @@
-// Webseiten-Analyse: Filter, Vergleich, Zielauswahl und Termin-Fenster
-
 var whatsappNummer = '4917643433973'
 
 // Ampel-Zahlen und Filter
@@ -21,7 +19,7 @@ filterknoepfe.forEach(function (knopf) {
 })
 zaehleBefunde()
 
-// Öffnet ein Aufklapp-Feld, wenn der Link auf seine Nummer zeigt
+// Aufklappen, wenn der Link auf den Punkt zeigt
 if (location.hash && document.querySelector('details' + location.hash)) {
   document.querySelector('details' + location.hash).open = true
 }
@@ -120,7 +118,7 @@ function oeffneFenster() {
   startzeit = Date.now()
   zeigeSchritt(1)
   document.getElementById('fehler1').textContent = ''
-  document.getElementById('slots').innerHTML = '<p>Freie Termine werden geladen …</p>'
+  document.getElementById('slots').innerHTML = '<p>Freie Termine werden geladen ...</p>'
   if (!fenster.open) fenster.showModal()
   fetch('https://praxisecht.de/slots.php')
     .then(function (antwort) { return antwort.json() })
@@ -164,7 +162,7 @@ document.getElementById('buchen').onclick = function () {
   daten.append('notiz', notiz.slice(0, 900))
 
   var knopf = this
-  knopf.disabled = true; knopf.textContent = 'Wird gesendet …'
+  knopf.disabled = true; knopf.textContent = 'Wird gesendet ...'
   fetch('https://praxisecht.de/sende-anfrage.php', { method: 'POST', body: daten })
     .then(function (antwort) { return antwort.json() })
     .then(function (antwort) {

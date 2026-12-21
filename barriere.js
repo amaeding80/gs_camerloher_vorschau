@@ -1,4 +1,4 @@
-// Barriere-Knopf: Schriftgroesse, Kontrast und Zeilenabstand, Auswahl bleibt im Browser gespeichert
+// Barriere-Knopf: Schrift, Kontrast und Zeilenabstand, bleibt im Browser gespeichert
 
 (function () {
   var speichername = "gs_camerloher_barriere";
@@ -25,7 +25,7 @@
     try { localStorage.setItem(speichername, JSON.stringify(einstellung)); } catch (fehler) {}
   }
 
-  // gleich im Kopf setzen, damit die Seite nicht kurz normal aufblitzt
+  // Sofort setzen, damit die Seite nicht kurz normal erscheint
   anwenden();
 
   var mensch = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="4.3" r="2.3" fill="currentColor"/><path d="M4 9c2.6.9 5.2 1.3 8 1.3S17.4 9.9 20 9M12 10.3v5M12 15.3l-3.4 5.7M12 15.3l3.4 5.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
@@ -122,8 +122,7 @@
       }
     });
 
-    // Am Handy stehen auf Startseite und Analyse zwei Knoepfe fest unten,
-    // der Barriere-Knopf sitzt dann darueber
+    // Am Handy sitzt der Knopf ueber der festen Leiste
     function platzieren() {
       var leiste = document.querySelector(".willkommen .knopfreihe");
       bereich.style.bottom = "";
