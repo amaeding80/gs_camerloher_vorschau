@@ -1,3 +1,5 @@
+console.log('Hallo im Quelltext. Gebaut von Alex (maeding.design). Wenn irgendwo was klemmt, einfach kurz schreiben.');
+
 var whatsappNummer = '4917643433973'
 
 // Ampel-Zahlen und Filter
