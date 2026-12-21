@@ -37,6 +37,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: "Sourcesans", "Segoe UI", Arial, sans-serif;
+  /* Etwas groesser, Eltern lesen das oft am Handy */
   font-size: 1.125rem;
   line-height: 1.6;
   color: var(--text);
@@ -117,6 +118,7 @@ p { margin: 0 0 1rem; }
 .menue a {
   display: inline-block;
   padding: 0.55rem 0.8rem;
+  /* 44px, damit man am Handy gut trifft */
   min-height: 44px;
   border-radius: 999px;
   text-decoration: none;
